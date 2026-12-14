@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Science and Maths Games for the Classroom</title>
+<meta name="description" content="Free browser games and simulations for NSW secondary science and maths classrooms.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Classroom Games</h1>
+  <p>Free browser games and simulations for secondary science and maths. Each runs in any modern browser with nothing to install.</p>
+</div></header>
+
+<nav class="filters" aria-label="Filter games"><div class="wrap" id="filters"></div></nav>
+
+<main><div class="wrap" id="sections"></div></main>
+
+<footer><div class="wrap">
+  Made by a NSW science teacher for classroom use. Games open in a new tab.
+</div></footer>
+
+<script src="games.js"></script>
+<script>
+(function () {
+  var subjectFilter = "All", stageFilter = "All";
+  var stages = ["Stage 4", "Stage 5", "Stage 6"];
+
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function chip(label, group, current) {
+    var b = el("button", { "class": "chip", type: "button", "aria-pressed": String(label === current) }, label);
+    b.addEventListener("click", function () {
+      if (group === "subject") subjectFilter = label; else stageFilter = label;
+      render();
+    });
+    return b;
+  }
+
+  function renderFilters() {
+    var f = document.getElementById("filters");
+    f.innerHTML = "";
+    f.appendChild(el("span", {}, "Subject:"));
+    ["All"].concat(SUBJECTS.map(function (s) { return s.id; })).forEach(function (s) {
+      f.appendChild(chip(s, "subject", subjectFilter));
+    });
+    f.appendChild(el("div", { "class": "sep" }));
+    f.appendChild(el("span", {}, "Stage:"));
+    ["All"].concat(stages).forEach(function (s) { f.appendChild(chip(s, "stage", stageFilter)); });
+  }
+
+  function card(g, colour) {
+    var c = el("article", { "class": "card" });
+    c.style.setProperty("--subject", colour);
+    c.appendChild(el("h3", {}, g.title));
+    c.appendChild(el("div", { "class": "targets" }, g.targets));
+    c.appendChild(el("p", { "class": "blurb" }, g.blurb));
+    var tags = el("div", { "class": "tags" });
+    tags.appendChild(el("span", { "class": "tag" }, g.kind));
+    g.stages.forEach(function (s) { tags.appendChild(el("span", { "class": "tag" }, s)); });
+    c.appendChild(tags);
+    var a = el("div", { "class": "actions" });
+    if (g.live) {
+      g.links.forEach(function (l, i) {
+        a.appendChild(el("a", { "class": "btn" + (i ? " secondary" : ""), href: l.url, target: "_blank", rel: "noopener" }, l.label));
+      });
+    } else {
+      a.appendChild(el("span", { "class": "soon" }, "Coming soon"));
+    }
+    c.appendChild(a);
+    if (g.credit) c.appendChild(el("p", { "class": "credit" }, g.credit));
+    return c;
+  }
+
+  function render() {
+    renderFilters();
+    var root = document.getElementById("sections");
+    root.innerHTML = "";
+    var shown = 0;
+    SUBJECTS.forEach(function (s) {
+      if (subjectFilter !== "All" && subjectFilter !== s.id) return;
+      var games = GAMES.filter(function (g) {
+        return g.subject === s.id && (stageFilter === "All" || g.stages.indexOf(stageFilter) >= 0);
+      });
+      if (!games.length) return;
+      var sec = el("section", { id: s.id.toLowerCase() });
+      sec.style.setProperty("--subject", s.colour);
+      sec.appendChild(el("h2", {}, s.id));
+      sec.appendChild(el("p", {}, s.blurb));
+      var grid = el("div", { "class": "grid" });
+      games.forEach(function (g) { grid.appendChild(card(g, s.colour)); shown++; });
+      sec.appendChild(grid);
+      root.appendChild(sec);
+    });
+    if (!shown) root.appendChild(el("p", { "class": "empty" }, "No games match those filters yet."));
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
