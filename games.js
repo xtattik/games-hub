@@ -90,6 +90,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Inclined Plane Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Friction on a slope, resolving forces, slip angle",
+    blurb: "Tilt a ramp under 12 objects and surfaces. Find the slip angle, compare static and kinetic friction, and measure the acceleration.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/incline-lab/" }],
+    live: true
+  },
+  {
     title: "Generator Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
