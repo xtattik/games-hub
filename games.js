@@ -19,6 +19,7 @@ window.SUBJECTS = [
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding and Year 11-12 virtual labs." },
+  { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the greenhouse effect and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -195,11 +196,21 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Climate Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 5"],
+    targets: "Natural and enhanced greenhouse effect, cutting emissions",
+    blurb: "Change the greenhouse gases and watch Earth's heat get trapped. Then plan the world's emissions cuts by sector and run to 2100 against the 1.5 and 2 °C goals.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/climate-lab/" }],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
     targets: "How infectious disease spreads",
-    blurb: "Pick a disease like measles or COVID-19, change infection risk and hospital beds, then test masks, distancing and vaccination on the outbreak.",
+    blurb: "Pick a disease like measles or COVID-19 (set to real-world values), change how easily it spreads and the hospital beds, then test masks, distancing and vaccination on the outbreak.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/disease-spread/" }],
     live: true
