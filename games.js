@@ -80,11 +80,11 @@ window.GAMES = [
     live: true
   },
   {
-    title: "Simple Machines Lab: Pulleys",
+    title: "Simple Machines Lab",
     subject: "Physics",
     stages: ["Stage 4"],
-    targets: "Pulleys, mechanical advantage and work (W = Fs)",
-    blurb: "Fixed pulleys or block and tackle with 1 to 4 pulleys. Pull the rope and watch force drop as rope distance grows, while work in equals work out. Extension mode adds friction.",
+    targets: "Pulleys, levers, ramps, wedges, gears and work (W = Fs)",
+    blurb: "Pulleys, levers, ramps and wedges, and gears. Trade force for distance and check that work in equals work out. Extension modes add friction.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://pulley-simulation.xtattik.workers.dev/" }],
     live: true
