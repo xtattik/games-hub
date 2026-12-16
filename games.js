@@ -80,11 +80,11 @@ window.GAMES = [
     live: true
   },
   {
-    title: "Pulley Simulator",
+    title: "Simple Machines Lab: Pulleys",
     subject: "Physics",
     stages: ["Stage 4"],
-    targets: "Pulleys and mechanical advantage",
-    blurb: "Change the number of rope segments and load to see the input force drop while the rope pulled grows.",
+    targets: "Pulleys, mechanical advantage and work (W = Fs)",
+    blurb: "Fixed pulleys or block and tackle with 1 to 4 pulleys. Pull the rope and watch force drop as rope distance grows, while work in equals work out. Extension mode adds friction.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://pulley-simulation.xtattik.workers.dev/" }],
     live: true
