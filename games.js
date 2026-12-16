@@ -30,7 +30,7 @@ window.GAMES = [
     targets: "Graphing linear equations",
     blurb: "Fire straight-line 'lasers' like y = 2x + 3 across a grid to hit hidden zombies. Easy to Boss modes, and gradient-intercept or point-gradient form.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://zombies-v-equations.pages.dev/" }],
+    links: [{ label: "Play", url: "https://zombies-v-equations.xtattik.workers.dev/" }],
     live: false
   },
   {
@@ -41,7 +41,7 @@ window.GAMES = [
     blurb: "Monster pets duel 1v1. Every attack means building an expression, collecting like terms and substituting a dice roll for x.",
     kind: "Game",
     links: [
-      { label: "Play online", url: "https://algebra-monster-battle.pages.dev/digital-game/" },
+      { label: "Play online", url: "https://algebra-monster-battle.xtattik.workers.dev/digital-game/" },
       { label: "Print-and-play", url: "https://github.com/xtattik/Algebra_Monster_battle#components" }
     ],
     live: false
@@ -53,7 +53,7 @@ window.GAMES = [
     targets: "Plotting coordinates",
     blurb: "Battleship on a four-quadrant grid. Call shots as (x, y) coordinates, including negatives. Play against the computer or a classmate.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://classroom-sims.pages.dev/battleship/" }],
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/battleship/" }],
     live: false
   },
   {
@@ -63,7 +63,7 @@ window.GAMES = [
     targets: "Gravity and curved paths",
     blurb: "Two-player artillery among planets. Pick an angle and launch speed, then watch inverse-square gravity bend, slingshot and orbit the shot.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://gravity-wars.pages.dev/gravity-wars.html" }],
+    links: [{ label: "Play", url: "https://gravity-wars.xtattik.workers.dev/gravity-wars.html" }],
     live: false
   },
   {
@@ -74,8 +74,8 @@ window.GAMES = [
     blurb: "Build a bridge from beams and roads, then send a train over it and see which members break under tension and compression.",
     kind: "Game",
     links: [
-      { label: "Play", url: "https://bridge-builder-web.pages.dev/Bridge%20Builder.html" },
-      { label: "Material Tester", url: "https://bridge-builder-web.pages.dev/Material%20Tester.html" }
+      { label: "Play", url: "https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html" },
+      { label: "Material Tester", url: "https://bridge-builder-web.xtattik.workers.dev/Material%20Tester.html" }
     ],
     live: false
   },
@@ -86,7 +86,7 @@ window.GAMES = [
     targets: "Pulleys and mechanical advantage",
     blurb: "Change the number of rope segments and load to see the input force drop while the rope pulled grows.",
     kind: "Simulation",
-    links: [{ label: "Open", url: "https://pulley-simulation.pages.dev/" }],
+    links: [{ label: "Open", url: "https://pulley-simulation.xtattik.workers.dev/" }],
     live: false
   },
   {
@@ -96,7 +96,7 @@ window.GAMES = [
     targets: "Electromagnetic induction",
     blurb: "A 3D generator to tweak and test, with a live formula and waveform. Reach the target output to clear each challenge level.",
     kind: "Simulation",
-    links: [{ label: "Open", url: "https://classroom-sims.pages.dev/generator-lab/" }],
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/generator-lab/" }],
     live: false
   },
   {
@@ -106,7 +106,7 @@ window.GAMES = [
     targets: "History of atomic models",
     blurb: "Journey from Democritus' apple to Dalton, Thomson, Rutherford and Bohr through hands-on mini labs, then build atoms.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://atomic-odyssey.pages.dev/" }],
+    links: [{ label: "Play", url: "https://atomic-odyssey.xtattik.workers.dev/" }],
     live: false
   },
   {
@@ -116,7 +116,7 @@ window.GAMES = [
     targets: "Ionic and covalent bonding",
     blurb: "Pull elements onto the bench and bond them in the right ratio for ionic compounds, or share electron pairs to build covalent molecules.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://chem-bonding-practice.pages.dev/" }],
+    links: [{ label: "Play", url: "https://chem-bonding-practice.xtattik.workers.dev/" }],
     live: false
   },
   {
@@ -126,7 +126,7 @@ window.GAMES = [
     targets: "How infectious disease spreads",
     blurb: "Pick a disease like measles or COVID-19, change infection risk and hospital beds, then test masks, distancing and vaccination on the outbreak.",
     kind: "Simulation",
-    links: [{ label: "Open", url: "https://classroom-sims.pages.dev/disease-spread/" }],
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/disease-spread/" }],
     live: false
   },
   {
@@ -136,7 +136,7 @@ window.GAMES = [
     targets: "Plant needs and life cycles",
     blurb: "Choose a species and soil, then manage sunlight and water as the plant moves through its life cycle in real time.",
     kind: "Simulation",
-    links: [{ label: "Open", url: "https://classroom-sims.pages.dev/plant-life/" }],
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/plant-life/" }],
     live: false
   },
   {
@@ -146,7 +146,7 @@ window.GAMES = [
     targets: "Logic gates (AND, OR, NOT)",
     blurb: "Flip inputs and switches until power reaches END. 135 puzzles that build up logic gate reasoning.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://circuit-scramble.pages.dev/" }],
+    links: [{ label: "Play", url: "https://circuit-scramble.xtattik.workers.dev/" }],
     live: false,
     credit: "Unofficial classroom rebuild of Circuit Scramble by Suborbital Games Inc."
   }
