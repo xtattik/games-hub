@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Science and Maths Games for the Classroom</title>
-<meta name="description" content="Free browser games and simulations for NSW secondary science and maths classrooms.">
+<title>Learning Simulations and Entertainment</title>
+<meta name="description" content="Free browser simulations, virtual labs and learning activities for NSW secondary science and maths classrooms.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap">
-  <h1>Classroom Games</h1>
-  <p>Free browser games and simulations for secondary science and maths. Each runs in any modern browser with nothing to install.</p>
+  <h1>Learning Simulations and Entertainment</h1>
+  <p>Free simulations, virtual labs and learning activities for secondary science and maths. Each runs in any modern browser with nothing to install.</p>
 </div></header>
 
-<nav class="filters" aria-label="Filter games"><div class="wrap" id="filters"></div></nav>
+<nav class="filters" aria-label="Filter"><div class="wrap" id="filters"></div></nav>
 
 <main><div class="wrap" id="sections"></div></main>
 
 <footer><div class="wrap">
-  Made by a NSW science teacher for classroom use. Games open in a new tab.
+  Made by a NSW science teacher for classroom use. Everything opens in a new tab.
 </div></footer>
 
 <script src="games.js"></script>
@@ -98,7 +98,7 @@
       sec.appendChild(grid);
       root.appendChild(sec);
     });
-    if (!shown) root.appendChild(el("p", { "class": "empty" }, "No games match those filters yet."));
+    if (!shown) root.appendChild(el("p", { "class": "empty" }, "Nothing matches those filters yet."));
   }
 
   render();

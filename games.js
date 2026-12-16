@@ -1,5 +1,5 @@
 /*
-  Games hub data. Edit this file to add, change or reorder games.
+  Hub data (Learning Simulations and Entertainment). Edit this file to add, change or reorder entries.
 
   Each game:
     title     - name on the card
@@ -7,7 +7,7 @@
     stages    - e.g. ["Stage 4"] or ["Stage 4", "Stage 5"]
     targets   - a few words on the skill/content the game practises
     blurb     - one or two sentences for teachers
-    kind      - "Game", "Simulation" or "Print-and-play"
+    kind      - "Game", "Simulation", "Virtual lab" or "Print-and-play"
     links     - buttons on the card: { label, url }
     live      - true once the game is deployed and the url works;
                 false shows the card with a "Coming soon" note instead of a working button
@@ -18,7 +18,7 @@ window.SUBJECTS = [
   { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
-  { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models and bonding." },
+  { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding and Year 11-12 virtual labs." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -117,6 +117,71 @@ window.GAMES = [
     blurb: "Pull elements onto the bench and bond them in the right ratio for ionic compounds, or share electron pairs to build covalent molecules.",
     kind: "Game",
     links: [{ label: "Play", url: "https://chem-bonding-practice.xtattik.workers.dev/" }],
+    live: true
+  },
+  {
+    title: "Titration Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Acid-base titration technique (Year 12)",
+    blurb: "Make a primary standard, standardise an acid, then find a base. Learn mode checks each step; Perform mode reviews your choices at the end. Advanced vinegar task.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/titration/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/acid-base-reactions/quantitative-analysis/#practical-titrations" }
+    ],
+    live: true
+  },
+  {
+    title: "Titration Curves Explorer",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "pH curves and indicators (Year 12)",
+    blurb: "Watch the pH curve build as you titrate strong and weak acids and bases, and see what an unsuitable indicator does.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/titration-curves/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/acid-base-reactions/quantitative-analysis/#titration-curves" }
+    ],
+    live: true
+  },
+  {
+    title: "Back Titration Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Back titration: calcium carbonate in eggshell (Year 12)",
+    blurb: "Weigh eggshell, react it with excess HCl and titrate what is left. Plan the mass and see what your technique does to the answer.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/back-titration/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/acid-base-reactions/quantitative-analysis/#part-b-a-back-titration" }
+    ],
+    live: true
+  },
+  {
+    title: "Solubility Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Precipitates and solubility rules (Years 11-12)",
+    blurb: "Mix ions on a spotting tile, build your own solubility rules, then identify the ions in an unknown solution.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/solubility/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/equilibrium/solution-equilibria/#practical-constructing-and-using-solubility-rules" }
+    ],
+    live: true
+  },
+  {
+    title: "Combustion Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Combustion of fuels and metals (Years 11-12)",
+    blurb: "Burn metals and test their oxides, compare complete combustion of fuels, and see when soot and carbon monoxide form.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/combustion/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/organic-chemistry/alcohols/#combustion-complete-and-incomplete" }
+    ],
     live: true
   },
   {

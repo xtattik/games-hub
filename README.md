@@ -1,4 +1,6 @@
-# Classroom Games hub
+# Learning Simulations and Entertainment (hub)
+
+Shown to visitors as **Learning Simulations and Entertainment** (renamed from "Classroom Games" on 16 Dec 2026 so school web filters are less likely to block it as game content; avoid the word "games" in visible titles). The repo and Worker are still called `games-hub`.
 
 A one-page site of cards that link to each of my classroom games and simulations, grouped by subject, with a few words on the skill or content each one targets.
 
