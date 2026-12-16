@@ -20,7 +20,7 @@ If Cloudflare insists on a different name, change `"name"` in that repo's `wrang
 
 | Game | Repo | Worker name | Build command | Link the hub uses |
 | --- | --- | --- | --- | --- |
-| The hub itself | games-hub | `games-hub` | *(blank)* | `/` |
+| The hub itself | games-hub | `sim-lab` | *(blank)* | `/` |
 | Battleship, Generator Lab, Disease Spread, Plant Life | classroom-sims | `classroom-sims` | *(blank)* | `/battleship/`, `/generator-lab/`, `/disease-spread/`, `/plant-life/` |
 | Zombies vs Equations | zombies_v_equations | `zombies-v-equations` | *(blank)* | `/` |
 | Algebra Monster Battle | Algebra_Monster_battle | `algebra-monster-battle` | *(blank)* | `/digital-game/` |

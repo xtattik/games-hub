@@ -2,7 +2,7 @@
 // The name must match the Worker's name in the Cloudflare dashboard.
 // Files listed in .assetsignore are not published.
 {
-  "name": "games-hub",
+  "name": "sim-lab",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./"
