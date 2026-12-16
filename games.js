@@ -31,7 +31,7 @@ window.GAMES = [
     blurb: "Fire straight-line 'lasers' like y = 2x + 3 across a grid to hit hidden zombies. Easy to Boss modes, and gradient-intercept or point-gradient form.",
     kind: "Game",
     links: [{ label: "Play", url: "https://zombies-v-equations.xtattik.workers.dev/" }],
-    live: false
+    live: true
   },
   {
     title: "Algebra Monster Battle",
@@ -44,7 +44,7 @@ window.GAMES = [
       { label: "Play online", url: "https://algebra-monster-battle.xtattik.workers.dev/digital-game/" },
       { label: "Print-and-play", url: "https://github.com/xtattik/Algebra_Monster_battle#components" }
     ],
-    live: false
+    live: true
   },
   {
     title: "Battleship on a Cartesian Plane",
@@ -54,7 +54,7 @@ window.GAMES = [
     blurb: "Battleship on a four-quadrant grid. Call shots as (x, y) coordinates, including negatives. Play against the computer or a classmate.",
     kind: "Game",
     links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/battleship/" }],
-    live: false
+    live: true
   },
   {
     title: "Gravity Wars",
@@ -64,7 +64,7 @@ window.GAMES = [
     blurb: "Two-player artillery among planets. Pick an angle and launch speed, then watch inverse-square gravity bend, slingshot and orbit the shot.",
     kind: "Game",
     links: [{ label: "Play", url: "https://gravity-wars.xtattik.workers.dev/gravity-wars.html" }],
-    live: false
+    live: true
   },
   {
     title: "Bridge Builder",
@@ -77,7 +77,7 @@ window.GAMES = [
       { label: "Play", url: "https://bridge-builder-web.xtattik.workers.dev/Bridge%20Builder.html" },
       { label: "Material Tester", url: "https://bridge-builder-web.xtattik.workers.dev/Material%20Tester.html" }
     ],
-    live: false
+    live: true
   },
   {
     title: "Pulley Simulator",
@@ -87,7 +87,7 @@ window.GAMES = [
     blurb: "Change the number of rope segments and load to see the input force drop while the rope pulled grows.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://pulley-simulation.xtattik.workers.dev/" }],
-    live: false
+    live: true
   },
   {
     title: "Generator Lab",
@@ -97,7 +97,7 @@ window.GAMES = [
     blurb: "A 3D generator to tweak and test, with a live formula and waveform. Reach the target output to clear each challenge level.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/generator-lab/" }],
-    live: false
+    live: true
   },
   {
     title: "Atomic Odyssey",
@@ -107,7 +107,7 @@ window.GAMES = [
     blurb: "Journey from Democritus' apple to Dalton, Thomson, Rutherford and Bohr through hands-on mini labs, then build atoms.",
     kind: "Game",
     links: [{ label: "Play", url: "https://atomic-odyssey.xtattik.workers.dev/" }],
-    live: false
+    live: true
   },
   {
     title: "Bond Builder",
@@ -117,7 +117,7 @@ window.GAMES = [
     blurb: "Pull elements onto the bench and bond them in the right ratio for ionic compounds, or share electron pairs to build covalent molecules.",
     kind: "Game",
     links: [{ label: "Play", url: "https://chem-bonding-practice.xtattik.workers.dev/" }],
-    live: false
+    live: true
   },
   {
     title: "Disease Spread Simulator",
@@ -127,7 +127,7 @@ window.GAMES = [
     blurb: "Pick a disease like measles or COVID-19, change infection risk and hospital beds, then test masks, distancing and vaccination on the outbreak.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/disease-spread/" }],
-    live: false
+    live: true
   },
   {
     title: "Plant Life Simulator",
@@ -137,7 +137,7 @@ window.GAMES = [
     blurb: "Choose a species and soil, then manage sunlight and water as the plant moves through its life cycle in real time.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/plant-life/" }],
-    live: false
+    live: true
   },
   {
     title: "Circuit Scramble",
@@ -147,7 +147,7 @@ window.GAMES = [
     blurb: "Flip inputs and switches until power reaches END. 135 puzzles that build up logic gate reasoning.",
     kind: "Game",
     links: [{ label: "Play", url: "https://circuit-scramble.xtattik.workers.dev/" }],
-    live: false,
+    live: true,
     credit: "Unofficial classroom rebuild of Circuit Scramble by Suborbital Games Inc."
   }
 ];
