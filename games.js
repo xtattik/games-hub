@@ -206,6 +206,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Homeostasis Lab",
+    subject: "Biology",
+    stages: ["Stage 5"],
+    targets: "Homeostasis, feedback loops, nervous and endocrine systems",
+    blurb: "Be the body's control centre. A quick tutorial, then three harder days: keep temperature, blood glucose, water and carbon dioxide in balance with sweat, shivering, insulin, glucagon, kidneys and breathing.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/homeostasis-lab/" }],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
