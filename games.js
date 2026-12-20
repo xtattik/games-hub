@@ -237,6 +237,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "PCR and Gel Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "PCR, primers, gel electrophoresis, DNA profiling",
+    blurb: "Design two primers, run the PCR cycles while the copies double, then load and run a gel and compare the bands against a ladder to solve a forensic or paternity case.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/pcr-gel/" }],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
