@@ -227,6 +227,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "DNA Face Builder",
+    subject: "Biology",
+    stages: ["Stage 5"],
+    targets: "DNA structure, base pairing, replication, mutations",
+    blurb: "Build a face from DNA: pick each feature, add its base pairs, then unzip and copy the DNA and watch the cells grow your face. Advanced: write codes, match strands, and a timed mutation challenge.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/dna-face/" }],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
