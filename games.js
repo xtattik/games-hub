@@ -240,8 +240,8 @@ window.GAMES = [
     title: "Inheritance Lab",
     subject: "Biology",
     stages: ["Stage 5"],
-    targets: "Punnett squares, pedigrees, dominant and recessive alleles",
-    blurb: "Fill in Punnett squares, read family trees to decide if a trait is dominant or recessive, and solve breeding challenges: test a mystery guinea pig, find hidden carriers, breed pure-breeding peas.",
+    targets: "Punnett squares, pedigrees, dominance, co-dominance, blood groups",
+    blurb: "Fill in Punnett squares, read family trees to decide if a trait is dominant or recessive, and solve breeding challenges. Challenge levels: two traits at once, blending snapdragons and ABO blood groups.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/inheritance-lab/" }],
     live: true
