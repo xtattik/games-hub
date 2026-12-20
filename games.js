@@ -7,7 +7,7 @@
     stages    - e.g. ["Stage 4"] or ["Stage 4", "Stage 5"]
     targets   - a few words on the skill/content the game practises
     blurb     - one or two sentences for teachers
-    kind      - "Game", "Simulation", "Virtual lab" or "Print-and-play"
+    kind      - "Game", "Simulation", "Virtual lab", "Skills practice" or "Print-and-play"
     links     - buttons on the card: { label, url }
     live      - true once the game is deployed and the url works;
                 false shows the card with a "Coming soon" note instead of a working button
@@ -15,6 +15,7 @@
 */
 
 window.SUBJECTS = [
+  { id: "Science Skills", colour: "#475569", blurb: "Using equipment, measuring and reading scales." },
   { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
@@ -193,6 +194,16 @@ window.GAMES = [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chemistry-labs/combustion/" },
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/organic-chemistry/alcohols/#combustion-complete-and-incomplete" }
     ],
+    live: true
+  },
+  {
+    title: "Reading Scales Lab",
+    subject: "Science Skills",
+    stages: ["Stage 4"],
+    targets: "Using equipment: reading scales, dials and meters",
+    blurb: "Read measuring cylinders, thermometers, rulers, tape measures, spring balances, dials and meters from a close-up picture. Four levels, from digital displays up to multi-range meters, plus practice on any one tool.",
+    kind: "Skills practice",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/reading-scales/" }],
     live: true
   },
   {
