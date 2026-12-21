@@ -257,6 +257,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Breathing Lab",
+    subject: "Biology",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Respiratory system, epiglottis, cilia and mucus, gas exchange, lung disease",
+    blurb: "Follow an oxygen molecule in through the nose, trachea and bronchioles to an alveolus, and a carbon dioxide molecule back out. Then see how asthma, emphysema, bronchitis, pneumonia and cystic fibrosis change breathing, and diagnose mystery patients.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/breathing-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
