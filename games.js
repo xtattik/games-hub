@@ -207,6 +207,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Fair Test Lab",
+    subject: "Science Skills",
+    stages: ["Stage 4", "Stage 5", "Stage 6"],
+    targets: "Planning investigations: variables, fair tests, repeats",
+    blurb: "A walkthrough, then sort independent, dependent, controlled and uncontrolled variables, spot the flaw in students' plans, and run your own two-variable test (pendulum or dissolving) to find which factors matter.",
+    kind: "Skills practice",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/fair-test/" }],
+    live: true
+  },
+  {
     title: "Climate Lab",
     subject: "Earth and Space",
     stages: ["Stage 5"],
