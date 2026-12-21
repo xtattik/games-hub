@@ -217,6 +217,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Graphing Lab",
+    subject: "Science Skills",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Processing data: choosing and drawing graphs",
+    blurb: "Why scientists graph, the four graph types and when to use them, choose the right graph for real data, then build your own with the right axes, labels, scales, points and line of best fit.",
+    kind: "Skills practice",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/graphing-lab/" }],
+    live: true
+  },
+  {
     title: "Climate Lab",
     subject: "Earth and Space",
     stages: ["Stage 5"],
