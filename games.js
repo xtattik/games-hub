@@ -19,7 +19,7 @@ window.SUBJECTS = [
   { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
-  { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding and Year 11-12 virtual labs." },
+  { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
   { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
@@ -129,6 +129,19 @@ window.GAMES = [
     blurb: "Pull elements onto the bench and bond them in the right ratio for ionic compounds, or share electron pairs to build covalent molecules.",
     kind: "Game",
     links: [{ label: "Play", url: "https://chem-bonding-practice.xtattik.workers.dev/" }],
+    live: true
+  },
+  {
+    title: "Rates Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Rates of reaction and collision theory",
+    blurb: "Watch acid particles hit zinc and see why temperature, concentration, surface area and catalysts change the rate. Predict-and-test pairs, plus an activation energy extension.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/rates-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/rates-of-reaction/" }
+    ],
     live: true
   },
   {
