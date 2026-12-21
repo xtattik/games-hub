@@ -20,7 +20,7 @@ window.SUBJECTS = [
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding and Year 11-12 virtual labs." },
-  { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the greenhouse effect and Earth's systems." },
+  { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -224,6 +224,16 @@ window.GAMES = [
     blurb: "Why scientists graph, the four graph types and when to use them, choose the right graph for real data, then build your own with the right axes, labels, scales, points and line of best fit.",
     kind: "Skills practice",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/graphing-lab/" }],
+    live: true
+  },
+  {
+    title: "Sun, Earth and Moon Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Day and night, seasons, Moon phases, tides, eclipses",
+    blurb: "An orrery with the real Sun and Moon for any date. Look up at the Moon from Sydney, predict where everything is, then zoom out to check. Predict, observe, explain challenges on phases, seasons, tides and eclipses.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sun-earth-moon/" }],
     live: true
   },
   {
