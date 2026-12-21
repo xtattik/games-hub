@@ -247,6 +247,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Circulation Lab",
+    subject: "Biology",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Heart, blood vessels, double circulation, gas exchange, heart disease",
+    blurb: "Steer a red blood cell around the heart, lungs and body, swapping oxygen and carbon dioxide. Then see how clogged and hardened arteries, a weak heart, high and low blood pressure and anaemia change the journey, and diagnose mystery patients.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/circulation-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
