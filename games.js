@@ -19,7 +19,7 @@ window.SUBJECTS = [
   { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
-  { id: "Chemistry", colour: "#047857", blurb: "Atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
+  { id: "Chemistry", colour: "#047857", blurb: "Density, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
   { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
@@ -109,6 +109,32 @@ window.GAMES = [
     blurb: "A 3D generator to tweak and test, with a live formula and waveform. Reach the target output to clear each challenge level.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/generator-lab/" }],
+    live: true
+  },
+  {
+    title: "Float or Sink Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Floating, sinking and comparing density",
+    blurb: "Predict what floats and sinks in water and other liquids, then put liquids and objects in order of density with no numbers.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/float-sink/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/chemistry/density/" }
+    ],
+    live: true
+  },
+  {
+    title: "Density Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Measuring and calculating density",
+    blurb: "Find the density of blocks and odd shapes, then shape boats, load them until they sink and graph how much they carry.",
+    kind: "Virtual lab",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/density-lab/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/chemistry/density/#measuring-density" }
+    ],
     live: true
   },
   {
