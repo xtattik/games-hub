@@ -158,6 +158,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Conservation of Mass Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Conservation of mass, open and closed systems",
+    blurb: "Predict what happens when steel wool burns on a pivot balance, then test five reactions in open and sealed containers, find missing masses, design a fair test and explain some puzzles.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/conservation-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/chemical-reactions/#the-law-of-conservation-of-mass" }
+    ],
+    live: true
+  },
+  {
     title: "Rates Lab",
     subject: "Chemistry",
     stages: ["Stage 5"],
