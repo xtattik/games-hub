@@ -82,6 +82,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Stopping Distance Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Reaction and braking distance, net force, Newton's laws, F = ma",
+    blurb: "A kangaroo hops onto the road. Find the fastest safe speed in the wet, on ice or with a phone, match the forces on the car, predict what doubling the speed or towing a trailer does, and solve road safety problems.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/stopping-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/motion/#motion-in-real-life-stopping-distance" }
+    ],
+    live: true
+  },
+  {
     title: "Simple Machines Lab",
     subject: "Physics",
     stages: ["Stage 4"],
