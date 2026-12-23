@@ -466,6 +466,29 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Data Lab",
+    subject: "Science Skills",
+    stages: ["Stage 5"],
+    targets: "Processing data: samples, averages, outliers",
+    blurb: "Dig into a barrel of lollies, test an ad with small and big surveys, and predict what is in a family pack. Then find out what moves the mean and median, deal with outliers honestly, and analyse your own investigation.",
+    kind: "Skills practice",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/data-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/skills/data-science/#analysing-data" }
+    ],
+    live: true
+  },
+  {
+    title: "Statistics Lab (extension)",
+    subject: "Science Skills",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Standard deviation, uncertainty, standard error, significance",
+    blurb: "Beyond the Stage 5 syllabus, one small step at a time: standard deviation, measurement error, error bars and p-values, with walkthroughs, then full analyses to do on your own. For depth studies, Science Extension and curious students.",
+    kind: "Skills practice",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/stats-lab/" }],
+    live: true
+  },
+  {
     title: "Sun, Earth and Moon Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
