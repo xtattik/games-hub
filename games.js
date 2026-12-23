@@ -416,6 +416,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Natural Selection Lab",
+    subject: "Biology",
+    stages: ["Stage 5"],
+    targets: "Natural selection, variation, mutation, isolation, new species",
+    blurb: "Hunt beetles as a hungry bird and see what your hunting does to the population. Then predict and test what makes a population change, split one species into two with a rising sea, and explain real cases like cane toads and antibiotic resistance.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/natural-selection/" }],
+    live: true
+  },
+  {
     title: "Circulation Lab",
     subject: "Biology",
     stages: ["Stage 4", "Stage 5"],
