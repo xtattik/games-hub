@@ -43,16 +43,20 @@
     return b;
   }
 
+  function filterRow(name, group, labels, current) {
+    var row = el("div", { "class": "filter-row", role: "group", "aria-label": name });
+    row.appendChild(el("span", {}, name + ":"));
+    var chips = el("div", { "class": "chips" });
+    ["All"].concat(labels).forEach(function (s) { chips.appendChild(chip(s, group, current)); });
+    row.appendChild(chips);
+    return row;
+  }
+
   function renderFilters() {
     var f = document.getElementById("filters");
     f.innerHTML = "";
-    f.appendChild(el("span", {}, "Subject:"));
-    ["All"].concat(SUBJECTS.map(function (s) { return s.id; })).forEach(function (s) {
-      f.appendChild(chip(s, "subject", subjectFilter));
-    });
-    f.appendChild(el("div", { "class": "sep" }));
-    f.appendChild(el("span", {}, "Stage:"));
-    ["All"].concat(stages).forEach(function (s) { f.appendChild(chip(s, "stage", stageFilter)); });
+    f.appendChild(filterRow("Subject", "subject", SUBJECTS.map(function (s) { return s.id; }), subjectFilter));
+    f.appendChild(filterRow("Stage", "stage", stages, stageFilter));
   }
 
   function card(g, colour) {

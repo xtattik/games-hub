@@ -9,12 +9,14 @@ header .wrap,main .wrap,footer .wrap{max-width:1100px;margin:0 auto}
 header h1{margin:0 0 4px;font-size:1.9rem;font-weight:500}
 header p{margin:0;opacity:.9}
 .filters{background:var(--brand-dark);padding:10px 20px;position:sticky;top:0;z-index:5}
-.filters .wrap{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.filters span{color:#fff;opacity:.8;font-size:.85rem;margin-right:4px}
+.filters .wrap{max-width:1100px;margin:0 auto;display:grid;gap:8px}
+.filter-row{display:flex;gap:8px;align-items:baseline}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.filters span{color:#fff;opacity:.8;font-size:.85rem;flex:0 0 3.7rem}
 .chip{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer}
 .chip[aria-pressed="true"]{background:#fff;color:var(--brand-dark);border-color:#fff}
+@media (max-width:480px){.filter-row{flex-direction:column;gap:4px}.filters span{flex-basis:auto}}
 .chip:focus-visible,.btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
-.sep{width:1px;height:22px;background:rgba(255,255,255,.3);margin:0 6px}
 main{padding:10px 20px 40px}
 section{margin-top:28px}
 section h2{margin:0;font-size:1.35rem;font-weight:500;display:flex;align-items:center;gap:10px}
