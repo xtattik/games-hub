@@ -171,6 +171,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Mass Spec Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Mass spectrometry, isotopes, monitoring pollutants",
+    blurb: "Watch ions bend through a mass spectrometer, read spectra, predict isotope patterns, identify mystery compounds and test water for pollutants.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/mass-spec-lab/" }],
+    live: true
+  },
+  {
     title: "Titration Lab",
     subject: "Chemistry",
     stages: ["Stage 6"],
