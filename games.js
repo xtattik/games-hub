@@ -369,8 +369,8 @@ window.GAMES = [
     title: "Homeostasis Lab",
     subject: "Biology",
     stages: ["Stage 5"],
-    targets: "Homeostasis, feedback loops, nervous and endocrine systems",
-    blurb: "Be the body's control centre. A quick tutorial, then three harder days: keep temperature, blood glucose, water and carbon dioxide in balance with sweat, shivering, insulin, glucagon, kidneys and breathing.",
+    targets: "Homeostasis, feedback loops, reaction time, reflex arcs, nervous and endocrine systems",
+    blurb: "Time your reactions and build a reflex arc, then be the body's control centre. A walkthrough, a tutorial and three harder days: keep temperature, blood glucose, water and carbon dioxide in balance with sweat, shivering, insulin, glucagon, kidneys and breathing.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/homeostasis-lab/" }],
     live: true
@@ -429,8 +429,8 @@ window.GAMES = [
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
-    targets: "How infectious disease spreads",
-    blurb: "Pick a disease like measles or COVID-19 (set to real-world values), change how easily it spreads and the hospital beds, then test masks, distancing and vaccination on the outbreak.",
+    targets: "How infectious disease spreads, vaccination, herd immunity",
+    blurb: "Pick a disease like measles or COVID-19 (set to real-world values), change how easily it spreads and the hospital beds, then test masks, distancing and vaccination on the outbreak and find the herd immunity threshold.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/disease-spread/" }],
     live: true
