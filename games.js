@@ -102,6 +102,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Wave Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Transverse and longitudinal waves, wavelength, frequency, amplitude, v = fλ",
+    blurb: "Shake a rope and a slinky side by side. Measure the waves to find the wave equation, predict what happens when you shake faster or tighten the rope, match a target wave and sort real waves.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/wave-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/waves/" }
+    ],
+    live: true
+  },
+  {
     title: "Generator Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
