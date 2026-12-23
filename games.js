@@ -366,6 +366,26 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Algal Bloom Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 5"],
+    targets: "Fertiliser runoff, eutrophication, sustainability",
+    blurb: "Spread fertiliser, watch what washes into the river, then grow a good crop without killing the fish. Finish by tracing a pollution source with water tests.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/algal-bloom/" }],
+    live: true
+  },
+  {
+    title: "Spectrum Detective",
+    subject: "Earth and Space",
+    stages: ["Stage 5"],
+    targets: "Absorption spectra, redshift, the expanding Universe",
+    blurb: "Match the dark lines in starlight to elements, measure the redshift of galaxies and find the pattern that points to the Big Bang.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/spectrum-detective/" }],
+    live: true
+  },
+  {
     title: "Homeostasis Lab",
     subject: "Biology",
     stages: ["Stage 5"],
