@@ -20,7 +20,7 @@ window.SUBJECTS = [
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Density, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
-  { id: "Earth and Space", colour: "#0e7490", blurb: "Climate, the Sun, Earth and Moon, and Earth's systems." },
+  { id: "Earth and Space", colour: "#0e7490", blurb: "Earthquakes, climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -273,6 +273,16 @@ window.GAMES = [
     blurb: "An orrery with the real Sun and Moon for any date. Look up at the Moon from Sydney, predict where everything is, then zoom out to check. Predict, observe, explain challenges on phases, seasons, tides and eclipses.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sun-earth-moon/" }],
+    live: true
+  },
+  {
+    title: "Earthquake Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Seismic waves, earthquake-safe buildings, Earth's structure",
+    blurb: "Watch four kinds of earthquake wave move the ground, protect a house and a skyscraper on a shake table, then use the waves to find a quake and see inside the Earth.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/earthquake-lab/" }],
     live: true
   },
   {
