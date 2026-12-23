@@ -171,6 +171,58 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Acids and Neutralisation Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Acids and bases, the pH scale, neutralisation, naming salts",
+    blurb: "Test household liquids, add a base drop by drop and watch the pH and the particles, predict what half or double the base will do, name the salt, and fix problems like sour soil.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/acid-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/acids-and-bases/#neutralisation" }
+    ],
+    live: true
+  },
+  {
+    title: "Half-life Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Radioactive decay, half-life, choosing a radioisotope",
+    blurb: "Shake 100 coins to make a decay curve, predict which atoms will decay and when, work through half-life questions with hints, and choose the right radioisotope for each job.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/half-life-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/nuclear-reactions/#half-life" }
+    ],
+    live: true
+  },
+  {
+    title: "Burning Fuels Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Complete and incomplete combustion, carbon monoxide safety",
+    blurb: "Open and close the air hole on a Bunsen burner, test what each flame makes, share out the oxygen atom by atom, and spot carbon monoxide danger. A lead-in to the Stage 6 Combustion Lab.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/fuel-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/organic-chemistry/#combustion-of-hydrocarbons" }
+    ],
+    live: true
+  },
+  {
+    title: "Polymer Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5"],
+    targets: "Monomers and polymers, thermoplastics, thermosetting plastics",
+    blurb: "Join monomers into chains, heat and pull plastics with different cross-links, predict what melts or springs back, and choose the right plastic for each job.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/polymer-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/chemistry/polymers/#properties-of-common-plastics" }
+    ],
+    live: true
+  },
+  {
     title: "Rates Lab",
     subject: "Chemistry",
     stages: ["Stage 5"],
