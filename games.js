@@ -108,6 +108,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Crash Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Newton's laws, car safety, stopping time and force, F = ma",
+    blurb: "Crash a test trolley in slow motion. Switch the seatbelt and crumple zone on and off, compare the force on the dummy, choose the forces at each moment, and design safer seats, helmets and playgrounds.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/crash-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/forces-and-newtons-laws/#newtons-laws-in-real-life-car-safety" }
+    ],
+    live: true
+  },
+  {
     title: "Simple Machines Lab",
     subject: "Physics",
     stages: ["Stage 4"],
