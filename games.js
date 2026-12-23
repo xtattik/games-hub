@@ -482,6 +482,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Immune Response Lab",
+    subject: "Biology",
+    stages: ["Stage 5"],
+    targets: "Immune response, antigens and antibodies, memory cells, vaccination",
+    blurb: "Be the immune system: send in phagocytes, find the lymphocyte that fits a flu virus and make antibodies. Then give a vaccine, compare what an infection and a vaccine do to the body, test boosters and changed viruses, and solve blood test cases.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/immune-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/biology/immunity-and-prevention/#layer-2-the-immune-response" }
+    ],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
