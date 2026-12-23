@@ -82,6 +82,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Graph Matcher",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Distance–time and speed–time graphs, speed and acceleration from slopes",
+    blurb: "Drive a car with a pedal so that its graph matches the target. Ten levels, feedback on every section, a which-graph-fits challenge, slope calculations and a free drive where you set a graph for a partner to match.",
+    kind: "Game",
+    links: [
+      { label: "Play", url: "https://classroom-sims.xtattik.workers.dev/graph-matcher/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/motion/#distancetime-graphs" }
+    ],
+    live: true
+  },
+  {
     title: "Stopping Distance Lab",
     subject: "Physics",
     stages: ["Stage 5"],
