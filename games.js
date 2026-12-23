@@ -181,6 +181,66 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Infrared Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Infrared spectroscopy, functional groups",
+    blurb: "Tune light until bonds vibrate, read spectra, identify compounds and follow an oxidation.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/infrared-lab/" }],
+    live: true
+  },
+  {
+    title: "NMR Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Carbon-13 and proton NMR",
+    blurb: "Chemical environments, the n + 1 rule, assigning spectra and mystery compounds.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/nmr-lab/" }],
+    live: true
+  },
+  {
+    title: "Colourimetry and AAS Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Calibration curves, colourimetry, atomic absorption",
+    blurb: "Choose a wavelength, make standards, calibrate and test water for metals.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/light-lab/" }],
+    live: true
+  },
+  {
+    title: "Flame Tests and Emission Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Flame tests, emission spectra",
+    blurb: "Flame colours, electrons falling between levels and mixtures from line spectra.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/flame-lab/" }],
+    live: true
+  },
+  {
+    title: "Calorimetry Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Enthalpy of neutralisation and dissolution",
+    blurb: "Measure temperature changes, extrapolate, calculate enthalpy and improve the calorimeter.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/calorimetry-lab/" }],
+    live: true
+  },
+  {
+    title: "Chem Detective",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Identifying organic unknowns",
+    blurb: "Name an unknown liquid while managing money, time, sample and the standard of proof.",
+    kind: "Virtual lab",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chem-detective/" }],
+    live: true
+  },
+  {
     title: "Titration Lab",
     subject: "Chemistry",
     stages: ["Stage 6"],
