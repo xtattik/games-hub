@@ -82,6 +82,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Graph Matcher",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Distance–time and speed–time graphs, speed and acceleration from slopes",
+    blurb: "Drive a car with a pedal so that its graph matches the target. Ten levels, feedback on every section, a which-graph-fits challenge, slope calculations and a free drive where you set a graph for a partner to match.",
+    kind: "Game",
+    links: [
+      { label: "Play", url: "https://classroom-sims.xtattik.workers.dev/graph-matcher/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/motion/#distancetime-graphs" }
+    ],
+    live: true
+  },
+  {
     title: "Stopping Distance Lab",
     subject: "Physics",
     stages: ["Stage 5"],
@@ -137,6 +150,19 @@ window.GAMES = [
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/wave-lab/" },
       { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/waves/" }
+    ],
+    live: true
+  },
+  {
+    title: "Sound Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Pitch and frequency, loudness and amplitude, reading a sound wave, the Doppler effect",
+    blurb: "Move the sliders to see a sound wave change and hear it at the same time. Match a mystery sound, then stand beside a road, or sit in the car, to find out why a car horn changes pitch as it drives past.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sound-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/sound/" }
     ],
     live: true
   },
