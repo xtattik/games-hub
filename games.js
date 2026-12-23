@@ -426,6 +426,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Gene Cut and Paste Lab",
+    subject: "Biology",
+    stages: ["Stage 5"],
+    targets: "Genetic modification, plasmids, enzymes, uses of genetic technology",
+    blurb: "Cut the human insulin gene out of DNA, paste it into a plasmid and grow bacteria that make insulin. Order the steps, do each one yourself, work out what went wrong in failed experiments, then use the method for cheese, crops and trees.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/gene-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/biology/genetic-technologies/#how-genetic-modification-works-making-insulin" }
+    ],
+    live: true
+  },
+  {
     title: "Circulation Lab",
     subject: "Biology",
     stages: ["Stage 4", "Stage 5"],
