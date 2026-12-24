@@ -707,6 +707,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Cell Explorer",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Plant and animal cells, organelles, specialised cells",
+    blurb: "Look inside plant and animal cells and watch each part work, build a cell, match special cells to their jobs and solve mystery cells. Then beat your best score in a quiz with four levels, from spotting parts by name to working them out from clues. Extension: fungi and bacteria.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/cell-explorer/" }],
+    live: true
+  },
+  {
     title: "Plant Life Simulator",
     subject: "Biology",
     stages: ["Stage 4"],
