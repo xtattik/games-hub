@@ -591,6 +591,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Microscope Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Using a light microscope, wet mounts, magnification, cell size, scientific drawings",
+    blurb: "Learn the parts, then focus a working microscope on a letter e and real-looking cells. Make a slide, work out sizes, fix common mistakes and hunt for a nucleus, a chloroplast and a swimming Paramecium. Good practice before the real prac.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/microscope-lab/" }],
+    live: true
+  },
+  {
     title: "Homeostasis Lab",
     subject: "Biology",
     stages: ["Stage 5"],
