@@ -730,6 +730,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Dichotomous Key Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Classification, using and making dichotomous keys",
+    blurb: "See one key change between seven layouts, from a branched tree to a circle. Identify space critters, find the mistakes in copied keys, learn what makes a good question, then build and test a key of your own.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/key-lab/" }],
+    live: true
+  },
+  {
     title: "Plant Life Simulator",
     subject: "Biology",
     stages: ["Stage 4"],
