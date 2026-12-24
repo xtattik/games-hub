@@ -108,6 +108,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Magnets and Fields Lab",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Non-contact forces, magnetic fields, electromagnets",
+    blurb: "Find the rule for push and pull, map a field you can't see, and build an electromagnet. Then steer a puck through eight magnetic mazes by placing magnets and switching them on and off. Compare magnets with gravity and static electricity.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/magnet-lab/" },
+      { label: "Magnetic maze", url: "https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=maze" }
+    ],
+    live: true
+  },
+  {
     title: "Power Bill Lab",
     subject: "Physics",
     stages: ["Stage 5"],
