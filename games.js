@@ -193,6 +193,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Colour Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Absorption and reflection, coloured lights, filters, why things have colour",
+    blurb: "Mix coloured torches, put filters in a beam and find out why a red apple turns black in blue light. Predict, test and explain, then use a filter to read a hidden message and write your own.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/colour-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/light/#absorption-and-colour" }
+    ],
+    live: true
+  },
+  {
     title: "Generator Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
