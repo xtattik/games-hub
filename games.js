@@ -134,6 +134,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Power Grid Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Energy sources, supply and demand, storage, cost and emissions",
+    blurb: "Run a power grid for a day and keep the lights on with coal, gas, solar, wind, hydro and a battery. Survive a heatwave, then plan a grid that is reliable, affordable and low in emissions.",
+    kind: "Game",
+    links: [
+      { label: "Play", url: "https://classroom-sims.xtattik.workers.dev/grid-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/energy-sources/#comparing-energy-sources" }
+    ],
+    live: true
+  },
+  {
     title: "Sankey Lab",
     subject: "Physics",
     stages: ["Stage 5"],
