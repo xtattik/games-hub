@@ -121,6 +121,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Sankey Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Conservation of energy, Sankey diagrams, wasted energy and efficiency",
+    blurb: "Drag arrows to build energy flow diagrams to scale for a globe, a fan, a car, a kettle and a solar panel. Spot the mistakes in others, calculate efficiency, cut the waste, and draw your own from experiment results.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sankey-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/energy/#sankey-diagrams" }
+    ],
+    live: true
+  },
+  {
     title: "Simple Machines Lab",
     subject: "Physics",
     stages: ["Stage 4"],
