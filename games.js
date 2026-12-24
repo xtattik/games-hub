@@ -720,6 +720,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Is It Alive?",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Living, dead and non-living things, MRS GREN",
+    blurb: "Test 18 things with MRS GREN, from a dog to fire, a dried-out water bear and a beam of light. See where the checklist fails, then build a better rule and argue about the hardest cases.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/is-it-alive/" }],
+    live: true
+  },
+  {
     title: "Cell Explorer",
     subject: "Biology",
     stages: ["Stage 4"],
