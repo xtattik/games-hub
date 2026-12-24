@@ -654,6 +654,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Mitosis Lab",
+    subject: "Biology",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Cell division, chromosomes, stages of mitosis, growth and repair",
+    blurb: "Watch one cell become two, with labels and explanations you can switch on and off. Order and name the stages, find dividing cells on an onion root slide, and test what happens when a step goes wrong.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/mitosis-lab/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/biology/cells/#how-cells-reproduce-mitosis" }
+    ],
+    live: true
+  },
+  {
     title: "Circulation Lab",
     subject: "Biology",
     stages: ["Stage 4", "Stage 5"],
