@@ -760,6 +760,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Microbe Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Bacteria, viruses and fungi, how germs spread, tracing an outbreak (extension)",
+    blurb: "Grow bacteria, mould and yeast, and find out why a virus is different. Follow the germs around a school, work out how each disease travels and choose the protection that blocks it, then trace five outbreaks to their source, including London in 1854.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/microbe-lab/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/biology/microbes-and-disease/" }
+    ],
+    live: true
+  },
+  {
     title: "Disease Spread Simulator",
     subject: "Biology",
     stages: ["Stage 5"],
