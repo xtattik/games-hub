@@ -571,6 +571,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Erosion Table",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Weathering, erosion and deposition, fair testing",
+    blurb: "Make it rain on a hill of soil and watch gullies form. Change the slope, rain and plants, predict what will wash away and where it will land, then protect a creek on a budget.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/erosion-lab/" }],
+    live: true
+  },
+  {
     title: "Climate Lab",
     subject: "Earth and Space",
     stages: ["Stage 5"],
