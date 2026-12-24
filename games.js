@@ -19,7 +19,7 @@ window.SUBJECTS = [
   { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
-  { id: "Chemistry", colour: "#047857", blurb: "Density, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
+  { id: "Chemistry", colour: "#047857", blurb: "Density, separating mixtures, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
   { id: "Earth and Space", colour: "#0e7490", blurb: "Earthquakes, climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
@@ -226,6 +226,16 @@ window.GAMES = [
     blurb: "A 3D generator to tweak and test, with a live formula and waveform. Reach the target output to clear each challenge level.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/generator-lab/" }],
+    live: true
+  },
+  {
+    title: "Separation Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Separating mixtures, physical properties, planning a method",
+    blurb: "Test 12 separation techniques, from sieving to distillation, and find out what each one can and can't do. Then plan your own method for 12 harder and harder mixtures. The order matters: gravel tears wet filter paper, sand blocks the tap and damp iron rusts.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/separation-lab/" }],
     live: true
   },
   {
