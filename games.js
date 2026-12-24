@@ -551,6 +551,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Rock Cycle Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Rock cycle, igneous, sedimentary and metamorphic rocks",
+    blurb: "Weather, bury, squeeze, melt and lift a rock to see what it becomes, and build your own map of the rock cycle. Predict and test, identify mystery rocks, then plan 12 journeys, such as turning lava into a slate roof.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/rock-cycle/" }],
+    live: true
+  },
+  {
     title: "Sun, Earth and Moon Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
