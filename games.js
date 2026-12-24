@@ -108,6 +108,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Power Bill Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Electrical energy and power, kilowatt-hours, running costs, energy rating labels",
+    blurb: "Run a day in a family home and watch the meter. Find what costs the most, cut the bill with only two changes, read energy rating labels to choose a fridge or dryer, and work out running costs.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/power-bill/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/electrical-circuits/#kilowatt-hours-and-your-power-bill" }
+    ],
+    live: true
+  },
+  {
     title: "Crash Lab",
     subject: "Physics",
     stages: ["Stage 5"],
@@ -130,6 +143,19 @@ window.GAMES = [
     links: [
       { label: "Play", url: "https://classroom-sims.xtattik.workers.dev/grid-lab/" },
       { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/energy-sources/#comparing-energy-sources" }
+    ],
+    live: true
+  },
+  {
+    title: "Sankey Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Conservation of energy, Sankey diagrams, wasted energy and efficiency",
+    blurb: "Drag arrows to build energy flow diagrams to scale for a globe, a fan, a car, a kettle and a solar panel. Spot the mistakes in others, calculate efficiency, cut the waste, and draw your own from experiment results.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sankey-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/energy/#sankey-diagrams" }
     ],
     live: true
   },
