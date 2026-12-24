@@ -800,6 +800,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Plant Transport Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Xylem and phloem, how water and sugar move in plants",
+    blurb: "Follow dye and sugar through a see-through plant, build each kind of tube, and predict what happens when a tree loses a ring of bark. Then collect evidence to find out what is wrong with six sick plants. Extension: find out what pulls water up a tall tree.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/plant-transport/" }],
+    live: true
+  },
+  {
     title: "Plant Life Simulator",
     subject: "Biology",
     stages: ["Stage 4"],
