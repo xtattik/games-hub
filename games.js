@@ -561,16 +561,6 @@ window.GAMES = [
     live: true
   },
   {
-    title: "Earthquake Lab",
-    subject: "Earth and Space",
-    stages: ["Stage 4"],
-    targets: "Seismic waves, earthquake-safe buildings, Earth's structure",
-    blurb: "Watch four kinds of earthquake wave move the ground, protect a house and a skyscraper on a shake table, then use the waves to find a quake and see inside the Earth.",
-    kind: "Simulation",
-    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/earthquake-lab/" }],
-    live: true
-  },
-  {
     title: "Plate Boundary Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
@@ -578,6 +568,16 @@ window.GAMES = [
     blurb: "Use 52 years of real earthquakes to find the edges of the Earth's plates. Pull plates apart, push them together and slide them past each other, then work out what is happening at seven mystery places.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/plate-lab/" }],
+    live: true
+  },
+  {
+    title: "Earthquake Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Seismic waves, earthquake-safe buildings, Earth's structure",
+    blurb: "Watch four kinds of earthquake wave move the ground, protect a house and a skyscraper on a shake table, then use the waves to find a quake and see inside the Earth.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/earthquake-lab/" }],
     live: true
   },
   {
