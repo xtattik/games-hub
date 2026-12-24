@@ -800,6 +800,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Photosynthesis Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Photosynthesis, respiration and fair tests",
+    blurb: "Go inside a leaf and work out what it needs to make food. Count bubbles from pondweed, test leaves for starch, and find out where a tree gets its mass. Then balance the air in a sealed jar and fix four greenhouses.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/photosynthesis-lab/" }],
+    live: true
+  },
+  {
     title: "Plant Transport Lab",
     subject: "Biology",
     stages: ["Stage 4"],
