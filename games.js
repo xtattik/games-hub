@@ -20,7 +20,7 @@ window.SUBJECTS = [
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Density, separating mixtures, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
-  { id: "Earth and Space", colour: "#0e7490", blurb: "Earthquakes, climate, the Sun, Earth and Moon, and Earth's systems." },
+  { id: "Earth and Space", colour: "#0e7490", blurb: "Plates, earthquakes, climate, the Sun, Earth and Moon, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -568,6 +568,16 @@ window.GAMES = [
     blurb: "Watch four kinds of earthquake wave move the ground, protect a house and a skyscraper on a shake table, then use the waves to find a quake and see inside the Earth.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/earthquake-lab/" }],
+    live: true
+  },
+  {
+    title: "Plate Boundary Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Tectonic plates, volcanoes, mountains and earthquakes",
+    blurb: "Use 52 years of real earthquakes to find the edges of the Earth's plates. Pull plates apart, push them together and slide them past each other, then work out what is happening at seven mystery places.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/plate-lab/" }],
     live: true
   },
   {
