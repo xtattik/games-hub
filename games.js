@@ -687,6 +687,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Digestion Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Digestive system, mechanical and chemical digestion, villi, disorders, scientific models",
+    blurb: "Find the organs, follow a sandwich from mouth to toilet, and predict where bread, chicken, butter and water get into the blood. Find out why the small intestine is so bumpy, diagnose six mystery patients, then plan, run and judge a model digestive system that you can make in class.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/digestion-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
