@@ -729,6 +729,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Biomes and Habitats Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Biomes, climate graphs, habitats and adaptations",
+    blurb: "Grow a biome from temperature and rain, find animals a safe spot, then send them to the wrong place and work out which feature would save them.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/biome-lab/" }],
+    live: true
+  },
+  {
     title: "Algal Bloom Lab",
     subject: "Earth and Space",
     stages: ["Stage 5"],
