@@ -82,6 +82,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Where Did the Energy Go?",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Energy transformations, conservation of energy, open and closed systems",
+    blurb: "The ball stopped bouncing, so where did its energy go? Hunt it down with a heat camera and an air detector, build a chain reaction machine that rings a bell, trace a hot shower back to the Sun, and find out why no machine runs forever.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/energy-hunt/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/physics/energy/#energy-transformations" }
+    ],
+    live: true
+  },
+  {
     title: "Vectors and Torque Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
