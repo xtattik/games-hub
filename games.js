@@ -278,6 +278,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Same Stuff or New Stuff?",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Physical and chemical changes, signs of a reaction, evidence",
+    blurb: "Watch things bubble, glow, rust and burn, and guess which ones make something new. Test what is left, then build a rule and see what breaks it. Zoom in on the particles, and use evidence to settle four arguments.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/change-lab/" }],
+    live: true
+  },
+  {
     title: "Separation Lab",
     subject: "Chemistry",
     stages: ["Stage 4"],
