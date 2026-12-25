@@ -69,6 +69,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Heat Transfer Lab",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Conduction, convection and radiation, conductors and insulators",
+    blurb: "Block the path of heat to find out how it travels. Race heat along metal rods, make currents in a tank of water, leave a shiny can and a black can in the sun, then design a flask that keeps soup hot and icy poles frozen. Ready for more? Keep a tent and a whole house cool on a 39 °C day.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/heat-lab/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/physics/energy/#heat-how-thermal-energy-moves" }
+    ],
+    live: true
+  },
+  {
     title: "Push and Pull Lab",
     subject: "Physics",
     stages: ["Stage 4"],
