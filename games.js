@@ -268,6 +268,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "States of Matter Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Particle model, changes of state and heating curves",
+    blurb: "Squash a solid, a liquid and a gas, then build your own particles and see if they act like the real thing. Heat ice to find out why the graph goes flat, predict everyday surprises, and name mystery substances from their curves.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/states-lab/" }],
+    live: true
+  },
+  {
     title: "Separation Lab",
     subject: "Chemistry",
     stages: ["Stage 4"],
