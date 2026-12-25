@@ -82,6 +82,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Vectors and Torque Lab",
+    subject: "Physics",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Adding vectors, components, relative velocity, free-body diagrams, torque",
+    blurb: "Steer a ship with two tugboats, cross a river in a current and work out every force on a braking car. Then loosen a rusty bolt, and keep a tower crane from tipping over.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/vectors-torque/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/fundamentals-of-mechanics/forces-and-motion/#part-2-drawing-and-adding-forces" }
+    ],
+    live: true
+  },
+  {
     title: "Bridge Builder",
     subject: "Physics",
     stages: ["Stage 4", "Stage 5"],
