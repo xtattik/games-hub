@@ -69,6 +69,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Push and Pull Lab",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Balanced and unbalanced forces, friction, net force",
+    blurb: "Get a team pushing and pulling a crate across ice, tiles and carpet. Measure what makes friction bigger, predict what happens when everyone lets go, add up the forces, then park the crate without breaking the glasses. Ready for more? Push a whole row of crates, or jump out of a plane.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/push-pull/" },
+      { label: "Notes", url: "https://stage-4-science-help.xtattik.workers.dev/physics/forces/#balanced-and-unbalanced-forces" }
+    ],
+    live: true
+  },
+  {
     title: "Bridge Builder",
     subject: "Physics",
     stages: ["Stage 4", "Stage 5"],
