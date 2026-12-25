@@ -288,6 +288,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Chromatography Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Paper chromatography, mixtures of dyes, using evidence",
+    blurb: "Pull black pens, coloured pens and lollies apart to find the dyes hiding inside. Work out why some dyes travel further, then use your strips to find out whose pen wrote a letter. Includes a forensic test, and Rf values to go further.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/chromatography-lab/" }],
+    live: true
+  },
+  {
     title: "Float or Sink Lab",
     subject: "Chemistry",
     stages: ["Stage 4"],
