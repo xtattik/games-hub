@@ -852,6 +852,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Food Web Lab",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Food webs, trophic levels, energy flow and change",
+    blurb: "Draw a food web, find out why food chains are short, then change one species and see which others move. Finish with Savanna Rivals: build a web that keeps your animal alive, against a friend or the computer.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/food-web/" }],
+    live: true
+  },
+  {
     title: "Photosynthesis Lab",
     subject: "Biology",
     stages: ["Stage 4"],
