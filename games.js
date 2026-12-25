@@ -715,6 +715,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Solar System Scale Walk",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Size and distance in the Solar System, scale and models",
+    blurb: "Shrink the Sun to a basketball, guess where the planets go, then walk down a street to find them. Race a flash of light, find out why every drawing gets it wrong, and plan a real walk for your oval.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/scale-walk/" }],
+    live: true
+  },
+  {
     title: "Plate Boundary Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
