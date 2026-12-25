@@ -856,9 +856,19 @@ window.GAMES = [
     subject: "Biology",
     stages: ["Stage 4"],
     targets: "Food webs, trophic levels, energy flow and change",
-    blurb: "Draw a food web, find out why food chains are short, then change one species and see which others move. Finish with Savanna Rivals: build a web that keeps your animal alive, against a friend or the computer.",
+    blurb: "Draw a food web, find out why food chains are short, then change one species and see which others move.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/food-web/" }],
+    live: true
+  },
+  {
+    title: "Foodweb Frenzy",
+    subject: "Biology",
+    stages: ["Stage 4"],
+    targets: "Food webs, competition and change in ecosystems",
+    blurb: "Choose an animal, then build a food web that keeps it alive. Release species, play event cards and beat a friend or the computer. Starts with a short tutorial.",
+    kind: "Game",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/foodweb-frenzy/" }],
     live: true
   },
   {
