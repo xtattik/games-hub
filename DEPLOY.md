@@ -29,6 +29,7 @@ If Cloudflare insists on a different name, change `"name"` in that repo's `wrang
 | Pulley Simulator | Pulley_Simulation | `pulley-simulation` | *(blank)* | `/` |
 | Bond Builder | chem_bonding_practice | `chem-bonding-practice` | *(blank)* | `/` |
 | Circuit Scramble | circuit-scramble | `circuit-scramble` | *(blank)* | `/` |
+| Mole in the Lab | mole-in-the-lab | `mole-in-the-lab` | *(blank)* | `/` |
 | Atomic Odyssey | atomic-odyssey | `atomic-odyssey` | `npm run build` | `/` |
 
 Notes:

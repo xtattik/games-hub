@@ -1046,5 +1046,15 @@ window.GAMES = [
     links: [{ label: "Play", url: "https://circuit-scramble.xtattik.workers.dev/" }],
     live: true,
     credit: "Unofficial classroom rebuild of Circuit Scramble by Suborbital Games Inc."
+  },
+  {
+    title: "Mole in the Lab",
+    subject: "Technologies",
+    stages: ["Stage 4", "Stage 5", "Stage 6"],
+    targets: "Logical deduction and critical thinking",
+    blurb: "Spies are hiding among the scientists. Use the clues to prove who is who, with no guessing. New puzzles every time, a tutorial, three levels and step-by-step hints.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://mole-in-the-lab.xtattik.workers.dev/" }],
+    live: false
   }
 ];
