@@ -173,6 +173,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Circuit Lab",
+    subject: "Physics",
+    stages: ["Stage 5"],
+    targets: "Series and parallel circuits, current, voltage, meters, short circuits",
+    blurb: "Will a second lamp make the first one dimmer? Fix circuits that won't light, follow the current, connect meters, predict seven tricky circuits, then wire up a torch, a cubby house and a kitchen that trips its breaker.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/circuit-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/electrical-circuits/#series-and-parallel-circuits" }
+    ],
+    live: true
+  },
+  {
     title: "Power Grid Lab",
     subject: "Physics",
     stages: ["Stage 5"],
