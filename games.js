@@ -288,6 +288,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Elements, Compounds and Mixtures Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4"],
+    targets: "Elements, compounds, mixtures and particle pictures",
+    blurb: "Test iron and sulfur before and after heating, then build a particle picture that explains the results. Sort pictures and tap the particle that proves your answer, try to pull substances apart, and work out six mystery samples.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/elements-lab/" }],
+    live: true
+  },
+  {
     title: "Separation Lab",
     subject: "Chemistry",
     stages: ["Stage 4"],
