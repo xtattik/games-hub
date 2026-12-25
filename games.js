@@ -134,15 +134,41 @@ window.GAMES = [
     live: true
   },
   {
-    title: "Magnets and Fields Lab",
+    title: "Magnetic Forces Lab",
     subject: "Physics",
     stages: ["Stage 4"],
     targets: "Non-contact forces, magnetic fields, electromagnets",
-    blurb: "Find the rule for push and pull, map a field you can't see, and build an electromagnet. Then steer a puck through eight magnetic mazes by placing magnets and switching them on and off. Compare magnets with gravity and static electricity.",
+    blurb: "Find the rule for push and pull, map a field you can't see, and build an electromagnet. Then steer a puck through eight magnetic mazes by placing magnets and switching them on and off.",
     kind: "Simulation",
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/magnet-lab/" },
       { label: "Magnetic maze", url: "https://classroom-sims.xtattik.workers.dev/magnet-lab/?mode=maze" }
+    ],
+    live: true
+  },
+  {
+    title: "Static Electricity Lab",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Electrostatic force, charging by rubbing, sparks and lightning",
+    blurb: "Rub things together and count the electrons that move. Find out which mystery objects are charged, see why a balloon sticks to a wall, build up a spark, and make a fuel truck safe.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/static-lab/" },
+      { label: "Mystery objects", url: "https://classroom-sims.xtattik.workers.dev/static-lab/?mode=rule&part=2" }
+    ],
+    live: true
+  },
+  {
+    title: "Gravity Lab",
+    subject: "Physics",
+    stages: ["Stage 4"],
+    targets: "Gravity, mass and weight, orbits, comparing non-contact forces",
+    blurb: "Weigh a bag of rice on ten worlds, find the rule for weight, and jump over a house on Pluto. Throw a ball fast enough to stay in orbit, then compare gravity with magnetic and electrostatic forces.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/gravity-lab/" },
+      { label: "Make an orbit", url: "https://classroom-sims.xtattik.workers.dev/gravity-lab/?mode=orbit" }
     ],
     live: true
   },
