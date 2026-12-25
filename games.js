@@ -20,7 +20,7 @@ window.SUBJECTS = [
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Density, separating mixtures, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
-  { id: "Earth and Space", colour: "#0e7490", blurb: "Plates, earthquakes, climate, the Sun, Earth and Moon, and Earth's systems." },
+  { id: "Earth and Space", colour: "#0e7490", blurb: "Plates, earthquakes, climate, the Sun, Earth and Moon, stars, and Earth's systems." },
   { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
 ];
 
@@ -712,6 +712,16 @@ window.GAMES = [
     blurb: "An orrery with the real Sun and Moon for any date. Look up at the Moon from Sydney, predict where everything is, then zoom out to check. Predict, observe, explain challenges on phases, seasons, tides and eclipses.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/sun-earth-moon/" }],
+    live: true
+  },
+  {
+    title: "Star Life Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Life cycle of stars, supernovas and black holes",
+    blurb: "Make three stars and watch each one live and die. Find out why the Sun will fade quietly, why bigger stars explode, and which ones leave a black hole. Then shine a torch near a black hole and solve six real cases.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/star-life/" }],
     live: true
   },
   {
