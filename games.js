@@ -494,6 +494,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Hot or Cold Lab",
+    subject: "Chemistry",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Exothermic and endothermic reactions, fair tests, energy curves",
+    blurb: "Measure reactions that warm up or cool down, test fairly, then design a hand warmer and a cold pack. Extension: activation energy, energy curves and catalysts.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/hot-cold/" }],
+    live: true
+  },
+  {
     title: "Rates Lab",
     subject: "Chemistry",
     stages: ["Stage 5"],
