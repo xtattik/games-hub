@@ -709,7 +709,7 @@ window.GAMES = [
     subject: "Earth and Space",
     stages: ["Stage 4"],
     targets: "Water cycle, water in Australia",
-    blurb: "Follow a drop through the cycle, test how it works, see where the rain goes, then keep a town in water through drought.",
+    blurb: "Follow a drop through the cycle, test how it works, see where the rain goes, then keep a town in water through drought. Includes a 1 to 5 player dice race.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/water-cycle/" }],
     live: true
