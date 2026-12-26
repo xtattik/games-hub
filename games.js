@@ -429,6 +429,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Atom and Crystal Lab",
+    subject: "Chemistry",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Electron shells, ions, ionic lattices, sub-shells",
+    blurb: "Build atoms, move electrons to make ions, grow crystal lattices and see where crystal shapes come from. Stage 6 extension: s, p, d and f.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/atom-lab/" }],
+    live: true
+  },
+  {
     title: "Conservation of Mass Lab",
     subject: "Chemistry",
     stages: ["Stage 5"],
