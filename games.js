@@ -705,6 +705,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Water Cycle Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 4"],
+    targets: "Water cycle, water in Australia",
+    blurb: "Follow a drop through the cycle, test how it works, see where the rain goes, then keep a town in water through drought.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/water-cycle/" }],
+    live: true
+  },
+  {
     title: "Rock Cycle Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
