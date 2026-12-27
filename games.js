@@ -59,6 +59,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "F(x) Apothecary",
+    subject: "Mathematics",
+    stages: ["Stage 4"],
+    targets: "Order of operations, inverse operations and function rules",
+    blurb: "Run a potion shop with number machines. Put them in the right order to fill each order, work backwards to find what went in, and test a mystery machine to find its rule. Starts with a short walkthrough.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/fx-apothecary/" }],
+    live: true
+  },
+  {
     title: "Battleship on a Cartesian Plane",
     subject: "Mathematics",
     stages: ["Stage 4"],
