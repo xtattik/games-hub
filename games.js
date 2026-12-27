@@ -69,6 +69,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Trust Your Gut?",
+    subject: "Mathematics",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Probability with coins, dice and cards",
+    blurb: "A gameshow of surprising chances. Lock in a gut answer, then play it 1,000 times to see who was right and why. Play alone or in up to four teams. Includes 14 famous puzzles and a lab to build your own.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/trust-your-gut/" }],
+    live: true
+  },
+  {
     title: "Battleship on a Cartesian Plane",
     subject: "Mathematics",
     stages: ["Stage 4"],
