@@ -16,7 +16,7 @@
 
 window.SUBJECTS = [
   { id: "Science Skills", colour: "#475569", blurb: "Using equipment, measuring and reading scales." },
-  { id: "Mathematics", colour: "#c2410c", blurb: "Algebra and graphing practice." },
+  { id: "Mathematics", colour: "#c2410c", blurb: "Number, algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Density, separating mixtures, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
@@ -46,6 +46,16 @@ window.GAMES = [
       { label: "Play online", url: "https://algebra-monster-battle.xtattik.workers.dev/digital-game/" },
       { label: "Print-and-play", url: "https://github.com/xtattik/Algebra_Monster_battle#components" }
     ],
+    live: true
+  },
+  {
+    title: "Lock-Breaker",
+    subject: "Mathematics",
+    stages: ["Stage 4"],
+    targets: "Factors, multiples and primes",
+    blurb: "Crack a vault of numbered locks. Bank a big number and your rival gets its factors, or build a chain until someone is stuck. Play a friend, three computer levels or solo vaults. Starts with a short walkthrough.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/lock-breaker/" }],
     live: true
   },
   {
