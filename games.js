@@ -141,8 +141,8 @@ window.GAMES = [
     title: "Vectors and Torque Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
-    targets: "Adding vectors, components, relative velocity, free-body diagrams, torque",
-    blurb: "Steer a ship with two tugboats, cross a river in a current and work out every force on a braking car. Then loosen a rusty bolt, and keep a tower crane from tipping over.",
+    targets: "Adding vectors, components, relative velocity, free-body diagrams, torque, centre of mass",
+    blurb: "Steer a ship with two tugboats, cross a river in a current and work out every force on a braking car. Then loosen a rusty bolt, and keep a tower crane from tipping over. Finish with hanging mobiles and centre of mass.",
     kind: "Simulation",
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/vectors-torque/" },
@@ -323,6 +323,32 @@ window.GAMES = [
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/wave-lab/" },
       { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/waves/" }
+    ],
+    live: true
+  },
+  {
+    title: "Tension Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Tension, spring balances, pulleys, ropes at angles",
+    blurb: "Guess what a spring balance will read, then test it. Balance three masses over two pulleys and work out the pull in ropes at angles.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/tension-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/fundamentals-of-mechanics/forces-and-motion/#part-3-connected-bodies-and-real-situations" }
+    ],
+    live: true
+  },
+  {
+    title: "Connected Blocks Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Connected objects, contact forces, tension, friction",
+    blurb: "Push or pull a line of blocks and see the force on each one. Add friction and something pushing back.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/connected-blocks/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/fundamentals-of-mechanics/forces-and-motion/#part-3-connected-bodies-and-real-situations" }
     ],
     live: true
   },
