@@ -327,6 +327,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Wave Properties Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Displacement graphs, period, frequency, wavelength, wave speed",
+    blurb: "Watch transverse and longitudinal waves draw their distance and time graphs, then read the graphs, find compressions and match a snapshot to one particle.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/wave-properties/" }],
+    live: true
+  },
+  {
     title: "Sound Lab",
     subject: "Physics",
     stages: ["Stage 5"],
