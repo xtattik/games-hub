@@ -1269,5 +1269,18 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/quantitative-chemistry/measures-of-concentration/#dilution" }
     ],
     live: true
+  },
+  {
+    title: "Shapes and Forces",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "VSEPR shapes, polarity, intermolecular forces and boiling points",
+    blurb: "Watch electron pairs push into shapes, predict shape and polarity from dot diagrams, melt and boil molecules and guess which boils first.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/shapes-forces/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/chemical-bonding/#molecular-shape-vsepr-theory" }
+    ],
+    live: true
   }
 ];
