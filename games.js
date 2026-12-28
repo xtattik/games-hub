@@ -327,6 +327,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Collision Track",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Conservation of momentum, elastic and inelastic collisions, kinetic energy",
+    blurb: "Crash two carts and watch their momentum and kinetic energy. Predict what happens, work out whether each collision is elastic, then try the calculations.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/collision-track/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/fundamentals-of-mechanics/momentum-and-energy/#part-2-momentum-and-collisions" }
+    ],
+    live: true
+  },
+  {
     title: "Motion Graphs Lab",
     subject: "Physics",
     stages: ["Stage 6"],
