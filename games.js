@@ -327,6 +327,45 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Superposition Bench",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Superposition, interference, standing waves, resonance, beats",
+    blurb: "Add two waves and see what they do. Find quiet spots between speakers, make a string resonate and tune by listening for beats.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/superposition-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/waves/wave-behaviours/#superposition-and-interference" }
+    ],
+    live: true
+  },
+  {
+    title: "Inverse Square Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Inverse square law, intensity, Doppler effect",
+    blurb: "Measure how light fades with distance, then find out why a passing siren drops in pitch and distant galaxies look red.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/inverse-square/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/waves/light-and-sound/#part-3-brightness-and-distance" }
+    ],
+    live: true
+  },
+  {
+    title: "Calorimeter Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Specific heat capacity, Q = mcΔT, thermal equilibrium",
+    blurb: "Race two heaters, mix hot with cold and identify a mystery metal from the temperature it leaves the water at.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/heat-capacity/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/physics/beyond/thermal-physics/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
