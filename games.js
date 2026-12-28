@@ -1217,5 +1217,44 @@ window.GAMES = [
     kind: "Game",
     links: [{ label: "Play", url: "https://mole-in-the-lab.xtattik.workers.dev/" }],
     live: true
+  },
+  {
+    title: "Right-Hand Rule Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Magnetic fields of wires and solenoids, right-hand grip rule",
+    blurb: "Grip a wire with a 3D right hand, see the field lines around wires and coils, test electromagnet cores and check which way the field points.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/right-hand-rule/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/electricity-and-magnetism/magnetism/#magnetic-field-lines" }
+    ],
+    live: true
+  },
+  {
+    title: "Field Mapper",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Electric fields, Coulomb's law, E = V/d",
+    blurb: "Place charges and feel out the field with a test charge, explore parallel plates and fire electrons between them.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/field-mapper/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/electricity-and-magnetism/electrostatics/#part-2-electric-fields-and-forces" }
+    ],
+    live: true
+  },
+  {
+    title: "Kirchhoff Checker",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Series and parallel circuits, junction and loop rules",
+    blurb: "Watch current split at junctions, walk a loop where voltage is height, fill in missing values and explain real meter readings.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/kirchhoff-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/electricity-and-magnetism/electric-circuits/#part-3-series-and-parallel-circuits" }
+    ],
+    live: true
   }
 ];
