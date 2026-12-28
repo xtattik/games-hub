@@ -1269,5 +1269,44 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/quantitative-chemistry/measures-of-concentration/#dilution" }
     ],
     live: true
+  },
+  {
+    title: "Shapes and Forces",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "VSEPR shapes, polarity, intermolecular forces and boiling points",
+    blurb: "Watch electron pairs push into shapes, predict shape and polarity from dot diagrams, melt and boil molecules and guess which boils first.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/shapes-forces/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/chemical-bonding/#molecular-shape-vsepr-theory" }
+    ],
+    live: true
+  },
+  {
+    title: "Counting by Weighing",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "The mole, molar mass and n = m ÷ MM",
+    blurb: "Weigh out a mole of different substances, compare them, build molar masses and solve mole problems.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/counting-by-weighing/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/quantitative-chemistry/mole-concept/#why-the-mole-is-so-useful-carbon-12-and-molar-mass" }
+    ],
+    live: true
+  },
+  {
+    title: "Trend Explorer",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Periodic trends: radius, ionisation energy, electronegativity and ions",
+    blurb: "See the trends as bar heights on the periodic table, plot them, make ions and build the explanations.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/trend-explorer/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/patterns-and-trends-in-the-periodic-table/#the-four-trends" }
+    ],
+    live: true
   }
 ];
