@@ -327,6 +327,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Motion Graphs Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Displacement, velocity and acceleration graphs, gradient, area under a graph",
+    blurb: "Drive a cart and watch three linked graphs draw at once. Then build graphs from a table of readings and pull the numbers back out of them.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/motion-graphs/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/fundamentals-of-mechanics/motion-relationships/#the-three-motion-graphs" }
+    ],
+    live: true
+  },
+  {
     title: "Tension Lab",
     subject: "Physics",
     stages: ["Stage 6"],
