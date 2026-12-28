@@ -1256,5 +1256,18 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/year11-physics/electricity-and-magnetism/electric-circuits/#part-3-series-and-parallel-circuits" }
     ],
     live: true
+  },
+  {
+    title: "Dilution Bench",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Dilutions, serial dilutions and c1V1 = n = c2V2",
+    blurb: "Pipette stock into a volumetric flask and watch the same moles spread out, plan serial dilutions to suit your glassware, and make a set of standards.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/dilution-bench/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/quantitative-chemistry/measures-of-concentration/#dilution" }
+    ],
+    live: true
   }
 ];
