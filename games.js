@@ -79,6 +79,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Search and Rescue",
+    subject: "Mathematics",
+    stages: ["Stage 5"],
+    targets: "Bearings, trigonometry and map reading",
+    blurb: "Fly a helicopter on a bearing and distance to find a lost bushwalker, then follow treasure maps with a protractor, ruler, scale and contour lines. Eight rescue levels, 12 treasure maps and endless surprise maps. Starts with a short walkthrough.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/search-rescue/" }],
+    live: true
+  },
+  {
     title: "Battleship on a Cartesian Plane",
     subject: "Mathematics",
     stages: ["Stage 4"],
