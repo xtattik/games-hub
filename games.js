@@ -99,6 +99,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Vector Rally",
+    subject: "Physics",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Velocity and acceleration as vectors",
+    blurb: "Race on a grid by adding vectors. Your car keeps its velocity, so brake well before the corner. Later tracks add rocks, sand, ice and wind. Play up to four on one screen, race the computer or beat the clock. Starts with a short walkthrough.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/vector-rally/" }],
+    live: true
+  },
+  {
     title: "Heat Transfer Lab",
     subject: "Physics",
     stages: ["Stage 4"],
