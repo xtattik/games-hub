@@ -701,8 +701,8 @@ window.GAMES = [
     title: "Flame Tests and Emission Lab",
     subject: "Chemistry",
     stages: ["Stage 6"],
-    targets: "Flame tests, emission spectra",
-    blurb: "Flame colours, electrons falling between levels and mixtures from line spectra.",
+    targets: "Flame tests, emission spectra, electron configurations",
+    blurb: "Flame colours, electrons falling between levels, mixtures from line spectra and orbital filling up to krypton.",
     kind: "Virtual lab",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/flame-lab/" }],
     live: true
@@ -1306,6 +1306,58 @@ window.GAMES = [
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/trend-explorer/" },
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/patterns-and-trends-in-the-periodic-table/#the-four-trends" }
+    ],
+    live: true
+  },
+  {
+    title: "Activity Series Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Metal displacement, activity series, half-equations and oxidation states",
+    blurb: "Test metals in water, acid and ion solutions, rank them, then follow the electrons.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/activity-series/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/chemical-reactions/classifying-chemical-reactions/#the-activity-series" }
+    ],
+    live: true
+  },
+  {
+    title: "Gas Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Gas laws, absolute zero, PV = nRT and molar volume",
+    blurb: "Squash and heat a gas, plot the readings and watch the particles.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/gas-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/quantitative-chemistry/properties-of-gases/#pressure-and-volume-constant-temperature" }
+    ],
+    live: true
+  },
+  {
+    title: "Distillation Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Simple and fractional distillation, crude oil and percentage composition",
+    blurb: "Collect fractions through a column, sort crude oil by boiling point and run the sand and salt practical.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/distillation-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/separation-of-mixtures/#the-big-idea-use-a-difference-in-a-physical-property" }
+    ],
+    live: true
+  },
+  {
+    title: "Collision Theory Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Activation energy, orientation and the Maxwell-Boltzmann distribution",
+    blurb: "Fire molecules together, reshape the energy curve and build rate explanations.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/rates-lab/year11/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/chemical-reactions/rates-of-reactions/#collision-theory" }
     ],
     live: true
   }
