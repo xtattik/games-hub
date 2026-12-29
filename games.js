@@ -701,8 +701,8 @@ window.GAMES = [
     title: "Flame Tests and Emission Lab",
     subject: "Chemistry",
     stages: ["Stage 6"],
-    targets: "Flame tests, emission spectra, electron configurations",
-    blurb: "Flame colours, electrons falling between levels, mixtures from line spectra and orbital filling up to krypton.",
+    targets: "Flame tests, emission spectra",
+    blurb: "Flame colours, electrons falling between levels and mixtures from line spectra.",
     kind: "Virtual lab",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/flame-lab/" }],
     live: true
@@ -1313,12 +1313,38 @@ window.GAMES = [
     title: "Activity Series Lab",
     subject: "Chemistry",
     stages: ["Stage 6"],
-    targets: "Metal displacement, activity series, half-equations and oxidation states",
+    targets: "Metal displacement, activity series and half-equations",
     blurb: "Test metals in water, acid and ion solutions, rank them, then follow the electrons.",
     kind: "Simulation",
     links: [
       { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/activity-series/" },
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/chemical-reactions/classifying-chemical-reactions/#the-activity-series" }
+    ],
+    live: true
+  },
+  {
+    title: "Oxidation State Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Oxidation state rules, calculations and redox",
+    blurb: "Score elements and ions, work out unknown states, then find what was oxidised and reduced.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/oxidation-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/chemical-reactions/classifying-chemical-reactions/#oxidation-states" }
+    ],
+    live: true
+  },
+  {
+    title: "Electron Configuration Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Sublevels, orbitals, spdf notation and ionisation energy",
+    blurb: "Turn orbitals in 3D, fill them for any element up to krypton and test the evidence.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/electron-config-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/properties-and-structure-of-matter/atomic-structure-and-electron-configuration/#energy-levels-sublevels-and-orbitals" }
     ],
     live: true
   },
