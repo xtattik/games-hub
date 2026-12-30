@@ -109,6 +109,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Physics Cannons",
+    subject: "Physics",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Projectile motion and parabolas",
+    blurb: "Fire a cannon at a hay bale over walls, under roofs, through a flaming hoop and past timed shields. Aim with an angle and speed, x and y velocities, or the equation of a parabola. Includes guided shots and a formula sheet.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://physics-canons.xtattik.workers.dev/" }],
+    live: true
+  },
+  {
     title: "Vector Rally",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
