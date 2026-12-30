@@ -1432,5 +1432,44 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/equilibrium/calculating-the-equilibrium-constant/#reaction-tables-ice-tables" }
     ],
     live: true
+  },
+  {
+    title: "Will It Precipitate?",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Solubility product (Ksp), Q and Ksp, predicting precipitates, solubility calculations",
+    blurb: "Mix two solutions and see if a solid forms. Predict what happens, then work through the numbers one step at a time and watch your own question on the bench.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/ksp-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/equilibrium/solution-equilibria/#predicting-whether-a-precipitate-forms" }
+    ],
+    live: true
+  },
+  {
+    title: "Acid Strength and Buffer Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Strong and weak acids, concentration, pH, Ka, buffers",
+    blurb: "Compare acids particle by particle, add acid and base to a buffer until it breaks, and take pH readings in a virtual prac.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/acid-strength/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/acid-base-reactions/acid-strength-and-buffers/" }
+    ],
+    live: true
+  },
+  {
+    title: "Molecule Builder",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Naming organic molecules, functional groups, isomers",
+    blurb: "Build a molecule and see its name, name molecules step by step, then hunt for every isomer of a formula.",
+    kind: "Game",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/molecule-builder/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/organic-chemistry/hydrocarbons/#naming-hydrocarbons-iupac" }
+    ],
+    live: true
   }
 ];
