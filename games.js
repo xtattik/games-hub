@@ -487,6 +487,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Photoelectric Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Photoelectric effect, photons, work function, stopping voltage, Planck’s constant",
+    blurb: "The brightest red light does nothing to sodium, but the dimmest violet light knocks electrons out at once. Find out why, stop the electrons with a voltage, and measure Planck’s constant yourself.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/photoelectric-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/nature-of-light/quantum-model-of-light/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
