@@ -1471,5 +1471,44 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/organic-chemistry/hydrocarbons/#naming-hydrocarbons-iupac" }
     ],
     live: true
+  },
+  {
+    title: "Galvanic Cell Builder",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Galvanic cells, electron and ion flow, standard reduction potentials, cell voltage",
+    blurb: "Join two half-cells and follow the electrons. Work out the voltage step by step, then measure cells in a virtual prac.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/galvanic-cell/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/applying-chemical-ideas/redox-and-galvanic-cells/#galvanic-cells" }
+    ],
+    live: true
+  },
+  {
+    title: "Ester Lab",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Esterification, reflux, separating and purifying, percentage yield",
+    blurb: "Make an ester that smells of bananas, then clean it up. See what each step removes and why the order matters.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/ester-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/organic-chemistry/esters/#practical-making-and-purifying-an-ester" }
+    ],
+    live: true
+  },
+  {
+    title: "Polymer Builder",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Addition and condensation polymers, repeating units, structure and properties",
+    blurb: "Draw repeating units, link up a polyester and count the water, then test how six plastics float, bend and melt.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/polymer-builder/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/applying-chemical-ideas/petroleum-and-polymers/#addition-polymers" }
+    ],
+    live: true
   }
 ];
