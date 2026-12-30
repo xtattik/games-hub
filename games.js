@@ -526,6 +526,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Decay Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Strong nuclear force, alpha, beta and gamma decay, nuclear equations, half-life, decay constant, radioisotopes",
+    blurb: "See why big nuclei fall apart, balance their decays, try to block alpha, beta and gamma, and set the chance of decay to find out what half-life really means.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/decay-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/matter-energy-and-the-cosmos/radioactivity/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
