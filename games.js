@@ -396,6 +396,45 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Projectile Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Projectile motion, velocity components, range, maximum height, time of flight",
+    blurb: "Throw a ball and drop another, then see which lands first. Launch at any angle, split the velocity into two parts, and predict where a ball will land in a virtual prac.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/projectile-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/advanced-mechanics/projectile-motion/" }
+    ],
+    live: true
+  },
+  {
+    title: "Circular Motion Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Centripetal force and acceleration, period, cars on bends, conical pendulum, banked tracks",
+    blurb: "Whirl a stopper, cut the string and see which way it goes. Drive a car round a wet bend, tilt the road, and find a mystery mass from its motion.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/circular-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/advanced-mechanics/circular-motion/" }
+    ],
+    live: true
+  },
+  {
+    title: "Orbit Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Orbits, Kepler's laws, gravitational potential energy, escape velocity, satellites",
+    blurb: "Launch a satellite and make it crash, circle or escape. Weigh the Earth and a mystery planet from their moons, then fire a rocket to change orbits.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/orbit-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/advanced-mechanics/motion-in-gravitational-fields/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
