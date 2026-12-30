@@ -1406,5 +1406,31 @@ window.GAMES = [
       { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-11/chemical-reactions/rates-of-reactions/#collision-theory" }
     ],
     live: true
+  },
+  {
+    title: "Equilibrium Sandbox",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Dynamic equilibrium, Le Chatelier's principle, Q and K",
+    blurb: "Let a reversible reaction settle, then add, remove, heat, cool or squeeze it. Watch the particles and the graph, predict the shift, and work out which way a mixture will go.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/equilibrium-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/equilibrium/factors-that-affect-equilibrium/#le-chateliers-principle" }
+    ],
+    live: true
+  },
+  {
+    title: "ICE Table Trainer",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "ICE tables, the equilibrium constant, equilibrium concentrations",
+    blurb: "Fill in a reaction table one step at a time, with a check and advice at every step. Then watch the same mixture settle in the Equilibrium Sandbox.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/ice-tables/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/year-12/equilibrium/calculating-the-equilibrium-constant/#reaction-tables-ice-tables" }
+    ],
+    live: true
   }
 ];
