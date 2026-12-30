@@ -1202,6 +1202,26 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Disease Detective",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Koch's postulates, pathogens, pure cultures, controls, incidence and prevalence",
+    blurb: "Work out which microbe is killing the tomatoes and prove it. Then follow the Australian doctor who drank bacteria to test an idea.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/koch-lab/" }],
+    live: true
+  },
+  {
+    title: "Nephron Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Kidneys, filtration, reabsorption, ADH and water balance, dialysis",
+    blurb: "Follow blood through a kidney filter, decide how much water to save, read urine tests and mix the fluid for a dialysis machine.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/nephron-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
