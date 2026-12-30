@@ -539,6 +539,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Nuclear Energy Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Mass defect, binding energy, fission, chain reactions, control rods and moderator, fusion, annihilation, PET",
+    blurb: "Join and split nuclei, set off a chain reaction, run a reactor with control rods, and use pairs of gamma rays to find a tumour.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/nuclear-energy-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/matter-energy-and-the-cosmos/nuclear-energy/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
