@@ -435,6 +435,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Particles in Fields Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Charges in electric and magnetic fields, electron guns, circular paths, velocity selectors, mass spectrometers",
+    blurb: "Fire electrons and protons through electric and magnetic fields and see how each one bends. Then weigh a mystery atom by measuring its path in a mass spectrometer.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/particle-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/electromagnetism/charged-particles-in-fields/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
