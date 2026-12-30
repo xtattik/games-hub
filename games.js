@@ -474,6 +474,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Interference Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Double slit, path difference, d sin θ = mλ, diffraction gratings, polarisation, Malus’s law",
+    blurb: "Send laser light through two tiny slits and make stripes. Find out how light plus light can give darkness, split white light with a grating, and measure the wavelength of a mystery laser with a ruler.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/interference-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/nature-of-light/wave-model-of-light/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
