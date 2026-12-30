@@ -823,6 +823,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Lab Setup Builder",
+    subject: "Science Skills",
+    stages: ["Stage 4", "Stage 5", "Stage 6"],
+    targets: "Planning and reporting: scientific diagrams of equipment",
+    blurb: "Drag beakers, burners, clamps, meters, ramps and more into place to make a labelled scientific diagram. See the same setup in 3D, then save either picture for a prac report. Includes 14 ready-made setups.",
+    kind: "Tool",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/lab-setup/" }],
+    live: true
+  },
+  {
     title: "Fair Test Lab",
     subject: "Science Skills",
     stages: ["Stage 4", "Stage 5", "Stage 6"],
