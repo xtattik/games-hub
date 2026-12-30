@@ -500,6 +500,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Relativity Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Special relativity, time dilation, length contraction, simultaneity, muons, relativistic momentum",
+    blurb: "Watch a clock slow down as it flies past, fly to a star eight light-years away in under two years on your own watch, follow a muon to the ground, and try to break the speed of light.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/relativity-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/nature-of-light/special-relativity/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
