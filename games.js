@@ -1092,6 +1092,36 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Membrane Transport Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Diffusion, osmosis, active transport and membrane structure",
+    blurb: "Get substances across a membrane, measure simple against facilitated diffusion, predict what cells do in salt water and run the potato prac.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/membrane-lab/" }],
+    live: true
+  },
+  {
+    title: "Enzyme Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Active sites, induced fit, temperature, pH and substrate concentration",
+    blurb: "Fit substrates to enzymes, run the catalase prac, see what boiling does and read enzyme graphs.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/enzyme-lab/" }],
+    live: true
+  },
+  {
+    title: "Surface Area to Volume Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Surface area to volume ratio and why cells are small",
+    blurb: "Work out ratios, run the agar cube prac, reshape the same volume and spot the pattern in villi, alveoli and root hairs.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/surface-area-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
