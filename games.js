@@ -1132,6 +1132,36 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Transpiration Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Stomata, cohesion–tension, the potometer and leaf adaptations",
+    blurb: "See how leaves pull water up a tree, run the potometer prac, keep a leaf alive on a hot day and design a leaf for the desert.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/transpiration-lab/" }],
+    live: true
+  },
+  {
+    title: "Selection Pressure Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Selection pressures, resistance, convergent and divergent evolution",
+    blurb: "Watch cane toads evolve as they spread, put snakes, parrots and blowflies under pressure, and try to keep insecticides working for 12 seasons.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/selection-lab/" }],
+    live: true
+  },
+  {
+    title: "Virtual Field Site",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Quadrats, transects, mark and recapture, predators and prey",
+    blurb: "Estimate flowers with quadrats, survey a creek bank, mark and recapture skinks, and predict booms and busts.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/field-site/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
