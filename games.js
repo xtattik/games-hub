@@ -461,6 +461,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Transformer Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Transformers, turns ratio, ideal power, eddy currents, laminated cores, power transmission",
+    blurb: "Wind your own coils to turn 230 V into 5 V, light some lamps, and fix a transformer that runs far too hot. Then find out why power lines use such high voltages.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/transformer-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/electromagnetism/applications-of-induction/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
