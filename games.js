@@ -1162,6 +1162,46 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Fire Regime Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Fire regimes, patch burning, cultural burning, sustainable ecosystems",
+    blurb: "Run 40 years of bushfires, find how often plants need fire, study evidence from Aboriginal rangers and scientists, and weigh up real decisions.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/fire-lab/" }],
+    live: true
+  },
+  {
+    title: "Meiosis Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Meiosis, crossing over, independent assortment, non-disjunction",
+    blurb: "Walk a cell through meiosis, shuffle its chromosomes to make different gametes, and see what happens when a division goes wrong.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/meiosis-lab/" }],
+    live: true
+  },
+  {
+    title: "Protein Factory",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Transcription, translation, splicing, mutations",
+    blurb: "Copy a real human gene, build its protein, then change one letter of the DNA and see what breaks.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/protein-factory/" }],
+    live: true
+  },
+  {
+    title: "Allele Drift Lab",
+    subject: "Biology",
+    stages: ["Stage 6"],
+    targets: "Genetic drift, bottlenecks, founders, gene flow, allele frequency",
+    blurb: "Draw beads to see luck change a population, run a bottleneck, rescue the survivors and work out allele frequencies.",
+    kind: "Simulation",
+    links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/drift-lab/" }],
+    live: true
+  },
+  {
     title: "PCR and Gel Lab",
     subject: "Biology",
     stages: ["Stage 6"],
