@@ -552,6 +552,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Star Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "H-R diagram, spectral class, Wien’s law, redshift, stellar evolution, pp chain and CNO, nucleosynthesis",
+    blurb: "Place real stars on the H-R diagram, read their light, then watch a star’s whole life as a path across the graph.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/star-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/matter-energy-and-the-cosmos/astrophysics/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
