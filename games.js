@@ -448,6 +448,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "DC Motor Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "The motor effect, torque on a coil, split-ring commutators, slip rings, factors that increase torque",
+    blurb: "Turn a coil between two magnets, find out why it gets stuck, and fit the ring that keeps it spinning. Then design a motor strong enough to lift a load.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/motor-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/electromagnetism/motor-effect/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
