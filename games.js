@@ -565,6 +565,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Uncertainty Trainer",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Uncertainty, error bars, line of best fit, gradient ± uncertainty, random and systematic error",
+    blurb: "Plot readings with error bars, tilt a line until it only just fits, and find out how sure you can be of the gradient.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/uncertainty-trainer/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/physics/beyond/uncertainty-and-graphs/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
