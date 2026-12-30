@@ -513,6 +513,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Energy Ladder Lab",
+    subject: "Physics",
+    stages: ["Stage 6"],
+    targets: "Energy levels, emission and absorption spectra, Rydberg formula, ionisation, de Broglie wavelength, standing waves",
+    blurb: "Move an electron up and down inside a hydrogen atom, catch the colours it gives out, fire photons that must match exactly, and find out why there are rungs at all.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/energy-ladder/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/year12-physics/matter-energy-and-the-cosmos/modelling-the-atom/" }
+    ],
+    live: true
+  },
+  {
     title: "Collision Track",
     subject: "Physics",
     stages: ["Stage 6"],
