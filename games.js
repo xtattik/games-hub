@@ -1080,9 +1080,9 @@ window.GAMES = [
   {
     title: "Rock Cycle Lab",
     subject: "Earth and Space",
-    stages: ["Stage 4"],
+    stages: ["Stage 4", "Stage 6"],
     targets: "Rock cycle, igneous, sedimentary and metamorphic rocks",
-    blurb: "Weather, bury, squeeze, melt and lift a rock to see what it becomes, and build your own map of the rock cycle. Predict and test, identify mystery rocks, then plan 12 journeys, such as turning lava into a slate roof.",
+    blurb: "Weather, bury, squeeze, melt and lift a rock to see what it becomes, and build your own map of the rock cycle. Predict and test, identify mystery rocks, then plan 12 journeys, such as turning lava into a slate roof. A Stage 6 tab adds metamorphism and a rock key.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/rock-cycle/" }],
     live: true
@@ -1180,6 +1180,32 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Carbon Cycle Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Carbon stores and flows, emissions, ocean acidification, weathering",
+    blurb: "Follow one carbon atom around the Earth, steer the world’s emissions to 2100, see what extra carbon dioxide does to a reef, and find the Earth’s slow thermostat.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/carbon-cycle/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-12/climate-science/" }
+    ],
+    live: true
+  },
+  {
+    title: "Tsunami and Cyclone Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Tsunami speed and height, tropical cyclones, forecasts and warnings",
+    blurb: "Race a tsunami across an ocean, bring it ashore, grow a tropical cyclone, then read the forecast and decide which towns to warn.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/hazard-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-12/natural-hazards/" }
+    ],
+    live: true
+  },
+  {
     title: "Earthquake Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
@@ -1192,9 +1218,9 @@ window.GAMES = [
   {
     title: "Erosion Table",
     subject: "Earth and Space",
-    stages: ["Stage 4"],
+    stages: ["Stage 4", "Stage 6"],
     targets: "Weathering, erosion and deposition, fair testing",
-    blurb: "Make it rain on a hill of soil and watch gullies form. Change the slope, rain and plants, predict what will wash away and where it will land, then protect a creek on a budget.",
+    blurb: "Make it rain on a hill of soil and watch gullies form. Change the slope, rain and plants, predict what will wash away and where it will land, then protect a creek on a budget. A Stage 6 tab adds soil texture and saving a paddock.",
     kind: "Simulation",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/erosion-lab/" }],
     live: true
