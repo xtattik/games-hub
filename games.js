@@ -69,6 +69,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Balance Breaker",
+    subject: "Mathematics",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Solving linear equations",
+    blurb: "A number is locked in a box on a set of scales. Free it by doing the same thing to both sides. Then find the line where someone else broke the balance, or tangle up an equation for a friend.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/balance-breaker/" }],
+    live: true
+  },
+  {
     title: "Trust Your Gut?",
     subject: "Mathematics",
     stages: ["Stage 4", "Stage 5"],
