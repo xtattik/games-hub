@@ -89,6 +89,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Price Wars",
+    subject: "Mathematics",
+    stages: ["Stage 4"],
+    targets: "Percentage increase and decrease, profit and loss",
+    blurb: "Run a shop and play percentage cards on your price tag or your rival's. The cheaper shop gets the customers, but only a price above cost makes a profit. Play a friend or the computer. Includes four sets of solo puzzles.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/price-wars/" }],
+    live: true
+  },
+  {
     title: "Search and Rescue",
     subject: "Mathematics",
     stages: ["Stage 5"],
