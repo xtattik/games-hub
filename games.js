@@ -1899,6 +1899,19 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Molecule Builder: Beyond the HSC",
+    subject: "Chemistry",
+    stages: ["Stage 6"],
+    targets: "Extension beyond the HSC: naming rings, ketones, ethers, peroxides, amines, amides and more",
+    blurb: "Go past the course: build rings, ethers, ketones and more, watch the name change, and name the molecules in paracetamol and vanilla.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/molecule-beyond/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/chemistry/beyond/naming-more-families/" }
+    ],
+    live: true
+  },
+  {
     title: "Galvanic Cell Builder",
     subject: "Chemistry",
     stages: ["Stage 6"],
