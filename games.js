@@ -1128,6 +1128,32 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Mineral ID Kit",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Mineral tests, dichotomous keys, mafic and felsic minerals, ore and cut-off grade",
+    blurb: "Scratch, streak, split and acid-test minerals, name mystery samples in as few tests as you can, then decide what is worth mining.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/mineral-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-11/australias-geological-and-energy-resources/" }
+    ],
+    live: true
+  },
+  {
+    title: "Seafloor Spreading Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Magnetic stripes, sea floor age, hotspots, slab pull, evidence for plate tectonics",
+    blurb: "Grow an ocean, read real magnetic stripes, drill the sea floor and clock Australia with its own line of old volcanoes.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/spreading-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-11/dynamic-earth/" }
+    ],
+    live: true
+  },
+  {
     title: "Earthquake Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
