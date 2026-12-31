@@ -1206,6 +1206,32 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Groundwater Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Aquifers, bores, recharge, salinity, pollution",
+    blurb: "Pump a bore beside a river, run the Great Artesian Basin for 220 years, keep salt out of a paddock and a town, then track down a pollution leak.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/groundwater-lab/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-11/human-impacts/" }
+    ],
+    live: true
+  },
+  {
+    title: "Ice Core Lab",
+    subject: "Earth and Space",
+    stages: ["Stage 6"],
+    targets: "Past climates, carbon dioxide, proxies, Earth’s orbit",
+    blurb: "Drill real Antarctic ice, read 800 000 years of temperature and carbon dioxide, then change Earth’s orbit to start and end an ice age.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/ice-core/" },
+      { label: "Notes", url: "https://senior-science-website.pages.dev/earth-and-environmental-science/year-12/climate-science/" }
+    ],
+    live: true
+  },
+  {
     title: "Earthquake Lab",
     subject: "Earth and Space",
     stages: ["Stage 4"],
