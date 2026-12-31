@@ -298,6 +298,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Black Box Circuits",
+    subject: "Physics",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Series, parallel and combination circuits, resistance, using evidence",
+    blurb: "A circuit is sealed in a box. Take meter readings, cross off the suspects and prove what's inside in as few readings as you can. Then draw hidden circuits yourself, or make a box to stump a friend. Starts with a short walkthrough.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/black-box/" }],
+    live: true
+  },
+  {
     title: "Power Grid Lab",
     subject: "Physics",
     stages: ["Stage 5"],
