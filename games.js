@@ -1049,7 +1049,7 @@ window.GAMES = [
     title: "Science Flash Cards",
     subject: "Science Skills",
     stages: ["Stage 4", "Stage 5", "Stage 6"],
-    targets: "Revision: every Stage 4 and 5 science topic, and Year 11 and 12 Physics",
+    targets: "Revision: every Stage 4 and 5 science topic, and Year 11 and 12 Physics and Chemistry",
     blurb: "Choose your topics and 10 to 50 cards, then go through them one at a time. Mark each one \"Got it\" or \"Not yet\", and go over the ones you missed until you have them all. Works on phones.",
     kind: "Skills practice",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/flash-cards/" }],
