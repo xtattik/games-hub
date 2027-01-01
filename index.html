@@ -90,7 +90,7 @@
     SUBJECTS.forEach(function (s) {
       if (subjectFilter !== "All" && subjectFilter !== s.id) return;
       var games = GAMES.filter(function (g) {
-        return g.subject === s.id && (stageFilter === "All" || g.stages.indexOf(stageFilter) >= 0);
+        return [].concat(g.subject).indexOf(s.id) >= 0 && (stageFilter === "All" || g.stages.indexOf(stageFilter) >= 0);
       });
       if (!games.length) return;
       var sec = el("section", { id: s.id.toLowerCase() });

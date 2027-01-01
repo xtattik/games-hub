@@ -3,7 +3,8 @@
 
   Each game:
     title     - name on the card
-    subject   - must match one of SUBJECTS below (decides which section it sits in)
+    subject   - must match one of SUBJECTS below (decides which section it sits in).
+                A list such as ["Mathematics", "Science Skills"] shows the card in each section
     stages    - e.g. ["Stage 4"] or ["Stage 4", "Stage 5"]
     targets   - a few words on the skill/content the game practises
     blurb     - one or two sentences for teachers
@@ -86,6 +87,16 @@ window.GAMES = [
     blurb: "A gameshow of surprising chances. Lock in a gut answer, then play it 1,000 times to see who was right and why. Play alone or in up to four teams. Includes 14 famous puzzles and a lab to build your own.",
     kind: "Game",
     links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/trust-your-gut/" }],
+    live: true
+  },
+  {
+    title: "BoggyMan",
+    subject: ["Mathematics", "Science Skills"],
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Search strategies, compass directions and comparing averages",
+    blurb: "Find the Boggies hiding in a marsh from compass clues. Choose any grid from 5 × 5 to 30 × 30 and lock the Boggies in place or let them wander. Name your own strategies, and the game graphs which one works best.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/boggyman/" }],
     live: true
   },
   {
