@@ -90,13 +90,13 @@ window.GAMES = [
     live: true
   },
   {
-    title: "BoggyMan",
+    title: "Bog Monster Hunt",
     subject: ["Mathematics", "Science Skills"],
     stages: ["Stage 4", "Stage 5"],
-    targets: "Search strategies, compass directions and comparing averages",
-    blurb: "Find the Boggies hiding in a marsh from compass clues. Choose any grid from 5 × 5 to 30 × 30 and lock the Boggies in place or let them wander. Name your own strategies, and the game graphs which one works best.",
+    targets: "Cardinal directions, strategy exploration and comparing averages",
+    blurb: "Track down monsters hiding in a marsh using clues from the cardinal directions (N, E, S, W) and the directions in between. Explore different search strategies, name your own, and graph which works best as the grid grows from 5 × 5 to 30 × 30 and the monsters are locked in place or free to move.",
     kind: "Game",
-    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/boggyman/" }],
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/bog-monster-hunt/" }],
     live: true
   },
   {
