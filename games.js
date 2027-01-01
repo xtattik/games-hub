@@ -1684,6 +1684,16 @@ window.GAMES = [
     live: true
   },
   {
+    title: "BoggyMan",
+    subject: "Technologies",
+    stages: ["Stage 4", "Stage 5"],
+    targets: "Search strategies, compass directions and comparing averages",
+    blurb: "Find the Boggies hiding in a marsh from compass clues. Choose any grid from 5 × 5 to 30 × 30 and lock the Boggies in place or let them wander. Name your own strategies, and the game graphs which one works best.",
+    kind: "Game",
+    links: [{ label: "Play", url: "https://classroom-sims.xtattik.workers.dev/boggyman/" }],
+    live: true
+  },
+  {
     title: "Circuit Scramble",
     subject: "Technologies",
     stages: ["Stage 4", "Stage 5"],
