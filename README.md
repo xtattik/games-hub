@@ -23,3 +23,5 @@ Each game stays in its own repository with its own Cloudflare deploy. This site 
 4. New subject? Add it to `SUBJECTS` at the top with a colour.
 
 Open `index.html` in a browser to check it. It works straight from the file.
+
+The search bar looks through each card's title, topic line (`targets`), blurb, kind, subject and stages, so a new card is searchable as soon as it is in `games.js`. For words that aren't on the card (such as "genetics" for Inheritance Lab), add them to `SEARCH_WORDS` at the bottom of `games.js`.

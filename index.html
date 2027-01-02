@@ -13,7 +13,13 @@
   <p>Free simulations, virtual labs and learning activities for secondary science and maths. Each runs in any modern browser with nothing to install.</p>
 </div></header>
 
-<nav class="filters" aria-label="Filter"><div class="wrap" id="filters"></div></nav>
+<nav class="filters" aria-label="Search and filter"><div class="wrap">
+  <div class="search" role="search">
+    <input id="search" type="search" placeholder="Search by topic or name, e.g. circuits" aria-label="Search the simulations by topic or name" autocomplete="off" spellcheck="false">
+    <span id="count" role="status"></span>
+  </div>
+  <div id="filters"></div>
+</div></nav>
 
 <main><div class="wrap" id="sections"></div></main>
 
@@ -24,7 +30,8 @@
 <script src="games.js"></script>
 <script>
 (function () {
-  var subjectFilter = "All", stageFilter = "All";
+  var subjectFilter = "All", stageFilter = "All", query = "";
+  var searchBox = document.getElementById("search"), count = document.getElementById("count");
   var stages = ["Stage 4", "Stage 5", "Stage 6"];
 
   function el(tag, attrs, text) {
@@ -50,6 +57,41 @@
     ["All"].concat(labels).forEach(function (s) { chips.appendChild(chip(s, group, current)); });
     row.appendChild(chips);
     return row;
+  }
+
+  // Search: every word typed must start a word on the card, so "ion" finds ions but not "solution".
+  // US spellings and "Year 7" style searches are turned into the words the cards use.
+  var SWAPS = { color: "colour", colors: "colour", gray: "grey", math: "maths", fiber: "fibre", center: "centre" };
+  var YEARS = { 7: "stage 4", 8: "stage 4", 9: "stage 5", 10: "stage 5", 11: "stage 6", 12: "stage 6" };
+
+  function words(text) {
+    return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f'\u2019]/g, "").split(/[^a-z0-9]+/).filter(Boolean);
+  }
+
+  function queryWords(text) {
+    text = text.toLowerCase().replace(/\b(?:year|yr)\s*(1[0-2]|[789])\b/g, function (m, y) { return YEARS[y]; });
+    return words(text).map(function (w) {
+      w = SWAPS[w] || w;
+      return w.length > 3 && /[^s]s$/.test(w) ? { one: w.slice(0, -1), many: w } : { start: w };
+    });
+  }
+
+  function hasAll(text, wanted) {
+    var have = words(text);
+    return wanted.every(function (w) {
+      return have.some(function (h) {
+        if (w.many) return h === w.one || h.indexOf(w.many) === 0;   // "moles" finds mole, not molecule
+        return /^\d+$/.test(w.start) ? h === w.start : h.indexOf(w.start) === 0;
+      });
+    });
+  }
+
+  // 0 = no match, 1 = somewhere on the card, 2 = in the topic line, 3 = in the title
+  function score(g, wanted) {
+    if (!wanted.length) return 1;
+    if (hasAll(g.title, wanted)) return 3;
+    if (hasAll(g.title + " " + g.targets, wanted)) return 2;
+    return hasAll([g.title, g.targets, g.blurb, g.kind, SEARCH_WORDS[g.title] || ""].concat(g.subject, g.stages).join(" "), wanted) ? 1 : 0;
   }
 
   function renderFilters() {
@@ -86,24 +128,46 @@
     renderFilters();
     var root = document.getElementById("sections");
     root.innerHTML = "";
-    var shown = 0;
+    var wanted = queryWords(query), found = [];
     SUBJECTS.forEach(function (s) {
       if (subjectFilter !== "All" && subjectFilter !== s.id) return;
       var games = GAMES.filter(function (g) {
-        return [].concat(g.subject).indexOf(s.id) >= 0 && (stageFilter === "All" || g.stages.indexOf(stageFilter) >= 0);
+        return [].concat(g.subject).indexOf(s.id) >= 0 && (stageFilter === "All" || g.stages.indexOf(stageFilter) >= 0) && score(g, wanted);
       });
+      if (wanted.length) games.sort(function (a, b) { return score(b, wanted) - score(a, wanted); });
       if (!games.length) return;
       var sec = el("section", { id: s.id.toLowerCase() });
       sec.style.setProperty("--subject", s.colour);
       sec.appendChild(el("h2", {}, s.id));
       sec.appendChild(el("p", {}, s.blurb));
       var grid = el("div", { "class": "grid" });
-      games.forEach(function (g) { grid.appendChild(card(g, s.colour)); shown++; });
+      games.forEach(function (g) { grid.appendChild(card(g, s.colour)); if (found.indexOf(g) < 0) found.push(g); });
       sec.appendChild(grid);
       root.appendChild(sec);
     });
-    if (!shown) root.appendChild(el("p", { "class": "empty" }, "Nothing matches those filters yet."));
+    count.textContent = wanted.length ? found.length + (found.length === 1 ? " match" : " matches") : "";
+    if (!found.length) nothingFound(root, wanted);
   }
+
+  function nothingFound(root, wanted) {
+    var box = el("div", { "class": "empty" });
+    box.appendChild(el("p", {}, wanted.length ? "Nothing matches that search here. Try a shorter word, or a different one." : "Nothing matches those filters yet."));
+    var elsewhere = wanted.length ? GAMES.filter(function (g) { return score(g, wanted); }).length : 0;
+    if (elsewhere) {
+      var b = el("button", { "class": "btn", type: "button" }, "Search every subject and stage (" + elsewhere + ")");
+      b.addEventListener("click", function () { subjectFilter = stageFilter = "All"; render(); searchBox.focus(); });
+      box.appendChild(b);
+    }
+    root.appendChild(box);
+  }
+
+  searchBox.addEventListener("input", function () {
+    query = searchBox.value;
+    render();
+    // The bar stays on screen while the page scrolls, so bring the results back to the top.
+    var bar = document.querySelector(".filters");
+    if (window.scrollY > bar.previousElementSibling.offsetHeight) window.scrollTo(0, bar.previousElementSibling.offsetHeight);
+  });
 
   render();
 })();
