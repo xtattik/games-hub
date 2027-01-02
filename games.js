@@ -707,6 +707,32 @@ window.GAMES = [
     live: true
   },
   {
+    title: "Light Bench",
+    subject: "Physics",
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Reflection, refraction, mirrors, lenses, prisms, focal length, images, telescopes",
+    blurb: "A virtual ray box kit. Drag, turn and reshape mirrors, lenses and prisms, find the focus, make images on a screen, then choose two lenses to build a telescope and look at the Moon and Jupiter.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/light-bench/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/light/#refraction" }
+    ],
+    live: true
+  },
+  {
+    title: "Eye Lab",
+    subject: ["Biology", "Physics"],
+    stages: ["Stage 5", "Stage 6"],
+    targets: "Parts of the eye, focusing, short and long sight, glasses, contact lenses, laser surgery",
+    blurb: "Follow light into the eye and see why the picture lands upside down. Find your blind spot, control the lens and pupil, fit glasses for four people, plan laser surgery and solve cases in the eye clinic.",
+    kind: "Simulation",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/eye-lab/" },
+      { label: "Notes", url: "https://stage-5-science-help.xtattik.workers.dev/physics/light/#how-the-eye-sees" }
+    ],
+    live: true
+  },
+  {
     title: "Generator Lab",
     subject: "Physics",
     stages: ["Stage 5", "Stage 6"],
