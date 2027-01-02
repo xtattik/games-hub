@@ -16,13 +16,13 @@
 */
 
 window.SUBJECTS = [
-  { id: "Science Skills", colour: "#475569", blurb: "Revision, using equipment, measuring and reading scales." },
+  { id: "Science Skills", colour: "#475569", blurb: "Revision, getting ideas, using equipment, measuring and reading scales." },
   { id: "Mathematics", colour: "#c2410c", blurb: "Number, algebra and graphing practice." },
   { id: "Physics", colour: "#1d4ed8", blurb: "Forces, motion, gravity and machines." },
   { id: "Biology", colour: "#be185d", blurb: "Living things, disease and the body." },
   { id: "Chemistry", colour: "#047857", blurb: "Density, separating mixtures, atoms, atomic models, bonding, reaction rates and Year 11-12 virtual labs." },
   { id: "Earth and Space", colour: "#0e7490", blurb: "Plates, earthquakes, climate, the Sun, Earth and Moon, stars, and Earth's systems." },
-  { id: "Technologies", colour: "#7c3aed", blurb: "Logic and computational thinking." }
+  { id: "Technologies", colour: "#7c3aed", blurb: "Design ideas, logic and computational thinking." }
 ];
 
 window.GAMES = [
@@ -1053,6 +1053,19 @@ window.GAMES = [
     blurb: "Choose your topics and 10 to 50 cards, then go through them one at a time. Mark each one \"Got it\" or \"Not yet\", and go over the ones you missed until you have them all. Works on phones.",
     kind: "Skills practice",
     links: [{ label: "Open", url: "https://classroom-sims.xtattik.workers.dev/flash-cards/" }],
+    live: true
+  },
+  {
+    title: "Inspiration Cards",
+    subject: ["Science Skills", "Technologies"],
+    stages: ["Stage 4", "Stage 5", "Stage 6"],
+    targets: "Creative thinking: getting, mixing, changing and choosing ideas",
+    blurb: "Stuck on a project? Draw a random question, such as \"What if your budget was halved?\" or \"How would you make the problem worse?\" Keep the useful ones and write your ideas. Works on phones, and prints as a deck of cards.",
+    kind: "Skills practice",
+    links: [
+      { label: "Open", url: "https://classroom-sims.xtattik.workers.dev/idea-cards/" },
+      { label: "Notes", url: "https://design-innovations-tech-site.xtattik.workers.dev/start/thinking-guide/#combine" }
+    ],
     live: true
   },
   {
